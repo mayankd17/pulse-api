@@ -1,6 +1,6 @@
 {
   "exchange_timing": {
-    "ist_time": "2026-11-30 18:20:35 IST",
+    "ist_time": "2026-11-30 20:21:23 IST",
     "date_str": "2026-11-30",
     "is_open": false,
     "is_weekend": false,
@@ -11,7 +11,7 @@
     "notice": "MARKET OFF TODAY (MARKET CLOSED: OFF-HOURS). Baseline established from 2026-11-30 session. Off-market news & global cues monitored with zero weekend decay."
   },
   "speedometer": {
-    "score": 37.4,
+    "score": 36.8,
     "regime": "Balanced Neutral",
     "en": {
       "summary": "Nifty at 26150.55 (MARKET CLOSED: OFF-HOURS). Volatility Index is 16.16 with Put-Call Ratio of 0.771.",
@@ -64,7 +64,7 @@
   },
   "detailed_multi_horizon": {
     "7_days": {
-      "score": 35,
+      "score": 34,
       "verdict": "Consolidation Corridor",
       "target_range": "25250.5 - 27050.5",
       "downside_prob_pct": 58,
@@ -79,7 +79,7 @@
       }
     },
     "30_days": {
-      "score": 40,
+      "score": 39,
       "verdict": "SMA-50 Mean Reversion",
       "target_range": "24437.0 - 27065.8",
       "downside_prob_pct": 55,
@@ -220,7 +220,7 @@
       "S5_Macro_Stress": 0.0,
       "S6_Sector_Breadth": 58.8,
       "S7_Order_Absorption": 28.8,
-      "S8_Lead_Lag_Gap": 99.5
+      "S8_Lead_Lag_Gap": 86.5
     },
     "active_weights": {
       "w1_Derivatives": "20%",
@@ -232,8 +232,8 @@
       "w7_Order_Absorption": "10%",
       "w8_Lead_Lag_Gap": "5%"
     },
-    "news_vector_delta": 2.14,
-    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d753.4) + (0.15\u00d736.0) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d758.8) + (0.1\u00d728.8) + (0.05\u00d799.5) + +2.14 = 37.4"
+    "news_vector_delta": 2.16,
+    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d753.4) + (0.15\u00d736.0) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d758.8) + (0.1\u00d728.8) + (0.05\u00d786.5) + +2.16 = 36.8"
   },
   "raw_scraped_data_feed": {
     "macro": {
@@ -247,14 +247,14 @@
       "vix_z_score_30d": 0.06,
       "parkinson_volatility": 13.27,
       "amihud_illiquidity": 0.0001,
-      "brent_crude_usd": 88.97,
-      "brent_1d_pct": -6.78,
+      "brent_crude_usd": 89.08,
+      "brent_1d_pct": -6.66,
       "usdinr": 92.32,
-      "us_10y_yield": 4.94,
-      "sp500_close": 7297.49,
-      "sp500_1d_pct": 1.6,
-      "dxy_close": 104.3,
-      "dxy_1d_pct": 0.28,
+      "us_10y_yield": 4.95,
+      "sp500_close": 7340.39,
+      "sp500_1d_pct": 0.59,
+      "dxy_close": 104.42,
+      "dxy_1d_pct": 0.39,
       "last_active_session_date": "2026-11-30"
     },
     "derivatives": {
@@ -305,13 +305,78 @@
     },
     "lead_lag_forecast": {
       "gap_bias": "Bullish Gap-Up",
-      "expected_gap_points": 247,
-      "net_macro_lead_pct": 1.978,
-      "sp500_change_pct": 1.6,
-      "dxy_change_pct": 0.28,
-      "crude_change_pct": -6.78
+      "expected_gap_points": 183,
+      "net_macro_lead_pct": 1.461,
+      "sp500_change_pct": 0.59,
+      "dxy_change_pct": 0.39,
+      "crude_change_pct": -6.66
     },
     "news_items": [
+      {
+        "title": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here",
+        "link": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 19:47:33 +0530",
+        "published_timestamp": "2026-11-30T19:47:33+05:30",
+        "summary": "Tata Group stocks like Tata Chemicals, Tata Motors, Tata Power, Tata Investment Corporation will remain in focus on Tuesday, 1 December.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "US stocks open higher as AI recovery continues after choppy run: Stock Market Live Updates",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 18:45:57 +0530",
+        "published_timestamp": "2026-11-30T18:45:57+05:30",
+        "summary": " ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.95
+      },
+      {
+        "title": "5 bold predictions on AI, gold prices, Anthropic, Nvidia and real estate - Interesting forecast by ex-OpenAI Researcher",
+        "link": "https://www.livemint.com/market/stock-market-news/5-bold-predictions-on-ai-gold-prices-anthropic-nvidia-and-real-estate-interesting-forecast-by-ex-openai-researcher-11796041340275.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 18:37:15 +0530",
+        "published_timestamp": "2026-11-30T18:37:15+05:30",
+        "summary": "In a 167-page investor letter dated November 28, Aschenbrenner shared his outlook on the rapid advancement of AI, including the possibility of Artificial General Intelligence (AGI) emerging as early a",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Street roars back in November, but will the rally survive December?",
+        "link": "https://www.livemint.com/market/indian-markets-roar-back-in-november-investors-fpi-gdp-ai-11796038311551.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 18:34:40 +0530",
+        "published_timestamp": "2026-11-30T18:34:40+05:30",
+        "summary": "Foreign buyers poured  \u20b91.6 trillion into reasonably valued Indian equities as global AI trades cooled, though crude oil and US tariff threats could still test the momentum. Will the rally survive Dec",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-holdings-and-investments-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-24-in-a-month/slideshow/136296341.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 17:55:53 +0530",
+        "published_timestamp": "2026-11-30T17:55:53+05:30",
+        "summary": "Six BSE 100 stocks, including Bajaj Holdings, Divi's Laboratories and ICICI Bank, hit fresh 52-week highs as the Sensex rallied 1,682 points, with monthly gains reaching 24%. ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.95
+      },
       {
         "title": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details",
         "link": "https://www.livemint.com/market/stock-market-news/bosch-stock-split-bonus-issue-2026-stock-hits-all-time-high-today-heres-record-date-returns-and-other-key-details-11796036416033.html",
@@ -534,6 +599,19 @@
         "effective_impact": -0.95
       },
       {
+        "title": "HUL Share Price Live Updates: HUL Stock Price History",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136285202.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 12:18:30 +0530",
+        "published_timestamp": "2026-11-30T12:18:30+05:30",
+        "summary": " ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.85,
+        "effective_impact": 0.0
+      },
+      {
         "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
         "source": "Economic Times",
@@ -543,8 +621,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": -1.0,
-        "beta_decay": 0.88,
-        "effective_impact": -0.839
+        "beta_decay": 0.85,
+        "effective_impact": -0.805
       },
       {
         "title": "India\u2019s richest state said to file $1 billion utility IPO soon",
@@ -556,7 +634,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.88,
+        "beta_decay": 0.84,
         "effective_impact": 0.0
       },
       {
@@ -569,8 +647,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.87,
-        "effective_impact": 0.829
+        "beta_decay": 0.84,
+        "effective_impact": 0.796
       },
       {
         "title": "Wheat rises on supply woes, firm demand",
@@ -582,7 +660,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.8,
+        "beta_decay": 0.77,
         "effective_impact": 0.0
       },
       {
@@ -595,7 +673,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.8,
+        "beta_decay": 0.77,
         "effective_impact": 0.0
       },
       {
@@ -608,8 +686,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.8,
-        "effective_impact": 0.756
+        "beta_decay": 0.76,
+        "effective_impact": 0.727
       },
       {
         "title": "Stock market outlook today,30 Nov:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
@@ -621,8 +699,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.79,
-        "effective_impact": 0.714
+        "beta_decay": 0.76,
+        "effective_impact": 0.685
       },
       {
         "title": "Asian market shares extend rally, Nvidia remains a risk",
@@ -634,8 +712,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.79,
-        "effective_impact": 0.752
+        "beta_decay": 0.76,
+        "effective_impact": 0.723
       },
       {
         "title": "Stock recommendations for 30 November from MarketSmith India",
@@ -647,7 +725,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.79,
+        "beta_decay": 0.76,
         "effective_impact": 0.0
       },
       {
@@ -660,7 +738,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.79,
+        "beta_decay": 0.75,
         "effective_impact": 0.0
       },
       {
@@ -673,7 +751,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.78,
+        "beta_decay": 0.75,
         "effective_impact": 0.0
       },
       {
@@ -686,7 +764,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.78,
+        "beta_decay": 0.75,
         "effective_impact": 0.0
       },
       {
@@ -699,8 +777,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.78,
-        "effective_impact": 0.702
+        "beta_decay": 0.75,
+        "effective_impact": 0.674
       },
       {
         "title": "November rally prompts mutual funds to sell equities; BAFs, MAAFs lead the way",
@@ -712,8 +790,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.78,
-        "effective_impact": 0.701
+        "beta_decay": 0.75,
+        "effective_impact": 0.673
       },
       {
         "title": "Hong Kong\u2019s Bear Turn Leaves Mega Stock Listings Under Water",
@@ -725,7 +803,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.77,
+        "beta_decay": 0.74,
         "effective_impact": 0.0
       },
       {
@@ -738,7 +816,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.65,
+        "beta_decay": 0.62,
         "effective_impact": 0.0
       },
       {
@@ -751,86 +829,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.64,
+        "beta_decay": 0.61,
         "effective_impact": 0.0
-      },
-      {
-        "title": "Wall St Week Ahead-Volatile stock market confronts jobs data, rate view as next tests",
-        "link": "https://www.livemint.com/market/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-11795960894762.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 19:31:34 +0530",
-        "published_timestamp": "2026-11-29T19:31:34+05:30",
-        "summary": "USA-STOCKS/WEEKAHEAD (REPEAT, UPDATE 1, SCHEDULED COLUMN):RPT-Wall St Week Ahead-Volatile stock market confronts jobs data, rate view as next tests",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.63,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Top-performing stocks: These 5 shares delivered up to 69% returns this week despite market volatility | Do you own?",
-        "link": "https://www.livemint.com/market/stock-market-news/topperforming-stocks-these-5-shares-delivered-up-to-69-returns-this-week-despite-market-volatility-do-you-own-11795954807380.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 19:01:52 +0530",
-        "published_timestamp": "2026-11-29T19:01:52+05:30",
-        "summary": "Top-performing stocks: The Indian stock market ended the week marginally lower, snapping a four-week winning streak as investors resorted to profit booking and consolidation.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.63,
-        "effective_impact": 0.565
-      },
-      {
-        "title": "Gold's global sell-off meets China's 174% buying surge: What it could mean for Indian gold rates",
-        "link": "https://www.livemint.com/market/golds-global-sell-off-meets-chinas-174-buying-surge-what-it-could-mean-for-indian-gold-rates-11795956414632.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 18:28:57 +0530",
-        "published_timestamp": "2026-11-29T18:28:57+05:30",
-        "summary": "China's gold imports jumped 174% in October despite falling prices. What does this mean for Indian gold buyers?",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.62,
-        "effective_impact": 0.558
-      },
-      {
-        "title": "Nasdaq 23/5 trading: What it is? How it works? New schedule, 1-hour pause - what does it mean for Indian and US investor",
-        "link": "https://www.livemint.com/market/stock-market-news/nasdaq-23-5-trading-what-it-is-how-it-works-new-schedule-1-hour-pause-what-does-it-mean-for-indian-and-us-investor-11795948404645.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 17:05:51 +0530",
-        "published_timestamp": "2026-11-29T17:05:51+05:30",
-        "summary": "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have just a one-hour daily trading break, between 8 pm and 9 pm ET.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.6,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-market-next-week-rbi-mpc-to-us-job-data-top-5-factors-that-may-dictate-sensex-nifty-movement-check-list-11795943676211.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 15:34:15 +0530",
-        "published_timestamp": "2026-11-29T15:34:15+05:30",
-        "summary": "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities enter the coming week following a pause in the recent rally, with the market's ability to hold key support levels like",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.59,
-        "effective_impact": 0.527
-      },
-      {
-        "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
-        "source": "Economic Times",
-        "published": "Sun, 29 Nov 2026 15:04:44 +0530",
-        "published_timestamp": "2026-11-29T15:04:44+05:30",
-        "summary": "New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent \u2014",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 0.58,
-        "effective_impact": -0.551
       }
     ]
   }
