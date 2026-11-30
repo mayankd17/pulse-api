@@ -1,25 +1,25 @@
 {
   "exchange_timing": {
-    "ist_time": "2026-11-29 20:49:20 IST",
-    "date_str": "2026-11-29",
+    "ist_time": "2026-11-30 07:21:40 IST",
+    "date_str": "2026-11-30",
     "is_open": false,
-    "is_weekend": true,
+    "is_weekend": false,
     "is_holiday": false,
     "holiday_name": "",
     "last_session_date": "2026-11-27",
-    "status_label": "MARKET CLOSED: WEEKEND",
-    "notice": "MARKET OFF TODAY (MARKET CLOSED: WEEKEND). Baseline established from 2026-11-27 session. Off-market news & global cues monitored with zero weekend decay."
+    "status_label": "MARKET CLOSED: OFF-HOURS",
+    "notice": "MARKET OFF TODAY (MARKET CLOSED: OFF-HOURS). Baseline established from 2026-11-27 session. Off-market news & global cues monitored with zero weekend decay."
   },
   "speedometer": {
-    "score": 37.6,
+    "score": 37.8,
     "regime": "Balanced Neutral",
     "en": {
-      "summary": "Nifty at 25607.2 (MARKET CLOSED: WEEKEND). Volatility Index is 16.55 with Put-Call Ratio of 0.771.",
+      "summary": "Nifty at 25607.2 (MARKET CLOSED: OFF-HOURS). Volatility Index is 16.55 with Put-Call Ratio of 0.771.",
       "why": "FII futures long ratio is suppressed at 11.2% vs Retail at 83.9%. Net institutional flow shows -245.5 Cr distribution.",
       "what_to_do": "Maintain 35% liquid cash. Set opportunistic SIP deployment factor to 1.12x."
     },
     "hi": {
-      "summary": "\u0928\u093f\u092b\u094d\u091f\u0940 25607.2 \u092a\u0930 \u0939\u0948 (MARKET CLOSED: WEEKEND)\u0964 VIX 16.55 \u0914\u0930 \u092a\u0941\u091f-\u0915\u0949\u0932 \u0930\u0947\u0936\u093f\u092f\u094b 0.771 \u092a\u0930 \u0939\u0948\u0964",
+      "summary": "\u0928\u093f\u092b\u094d\u091f\u0940 25607.2 \u092a\u0930 \u0939\u0948 (MARKET CLOSED: OFF-HOURS)\u0964 VIX 16.55 \u0914\u0930 \u092a\u0941\u091f-\u0915\u0949\u0932 \u0930\u0947\u0936\u093f\u092f\u094b 0.771 \u092a\u0930 \u0939\u0948\u0964",
       "why": "FII \u0932\u0949\u0928\u094d\u0917 \u0905\u0928\u0941\u092a\u093e\u0924 \u0915\u0947\u0935\u0932 11.2% \u0939\u0948 \u091c\u092c\u0915\u093f \u0930\u093f\u091f\u0947\u0932 83.9% \u0932\u0949\u0928\u094d\u0917 \u0939\u0948\u0964 \u0938\u0902\u0938\u094d\u0925\u093e\u0917\u0924 \u092c\u093f\u0915\u0935\u093e\u0932\u0940 -245.5 Cr \u0939\u0948\u0964",
       "what_to_do": "\u0915\u0948\u0936 \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916\u0947\u0902 \u0914\u0930 SIP \u092e\u0932\u094d\u091f\u0940\u092a\u094d\u0932\u093e\u092f\u0930 1.12x \u0930\u0916\u0947\u0902\u0964"
     }
@@ -220,7 +220,7 @@
       "S5_Macro_Stress": 0.0,
       "S6_Sector_Breadth": 59.7,
       "S7_Order_Absorption": 63.0,
-      "S8_Lead_Lag_Gap": 85.0
+      "S8_Lead_Lag_Gap": 90.5
     },
     "active_weights": {
       "w1_Derivatives": "20%",
@@ -232,8 +232,8 @@
       "w7_Order_Absorption": "10%",
       "w8_Lead_Lag_Gap": "5%"
     },
-    "news_vector_delta": 1.0,
-    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d744.0) + (0.15\u00d735.7) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d759.7) + (0.1\u00d763.0) + (0.05\u00d785.0) + +1.00 = 37.6"
+    "news_vector_delta": 0.85,
+    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d744.0) + (0.15\u00d735.7) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d759.7) + (0.1\u00d763.0) + (0.05\u00d790.5) + +0.85 = 37.8"
   },
   "raw_scraped_data_feed": {
     "macro": {
@@ -247,14 +247,14 @@
       "vix_z_score_30d": 0.48,
       "parkinson_volatility": 13.13,
       "amihud_illiquidity": 0.0001,
-      "brent_crude_usd": 90.84,
-      "brent_1d_pct": -3.98,
+      "brent_crude_usd": 90.81,
+      "brent_1d_pct": -4.85,
       "usdinr": 92.98,
       "us_10y_yield": 4.94,
       "sp500_close": 7297.49,
       "sp500_1d_pct": 1.6,
-      "dxy_close": 104.01,
-      "dxy_1d_pct": 0.33,
+      "dxy_close": 104.22,
+      "dxy_1d_pct": 0.2,
       "last_active_session_date": "2026-11-27"
     },
     "derivatives": {
@@ -305,13 +305,169 @@
     },
     "lead_lag_forecast": {
       "gap_bias": "Bullish Gap-Up",
-      "expected_gap_points": 175,
-      "net_macro_lead_pct": 1.401,
+      "expected_gap_points": 202,
+      "net_macro_lead_pct": 1.62,
       "sp500_change_pct": 1.6,
-      "dxy_change_pct": 0.33,
-      "crude_change_pct": -3.98
+      "dxy_change_pct": 0.2,
+      "crude_change_pct": -4.85
     },
     "news_items": [
+      {
+        "title": "Wheat rises on supply woes, firm demand",
+        "link": "https://www.livemint.com/market/wheat-rises-on-supply-woes-firm-demand-11796002481387.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 07:04:41 +0530",
+        "published_timestamp": "2026-11-30T07:04:41+05:30",
+        "summary": "GLOBAL-GRAINS/:GRAINS-Wheat rises on supply woes, firm demand",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Siemens Energy charged by transmission investment cycle",
+        "link": "https://www.livemint.com/market/mark-to-market/siemens-energy-results-share-price-siemens-power-transmission-india-11795922408071.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 07:00:45 +0530",
+        "published_timestamp": "2026-11-30T07:00:45+05:30",
+        "summary": "Siemens Energy is benefiting from rising investment in power transmission infrastructure in India and overseas, with transmission constituting about 72% of the outstanding order book.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Cement companies expect higher H2 growth on housing, infra push",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 06:57:16 +0530",
+        "published_timestamp": "2026-11-30T06:57:16+05:30",
+        "summary": "Cement manufacturers expect robust growth and margins in the second half of FY27 due to increased construction activity. Companies like UltraTech Cement and Ambuja Cements reported sales growth in Q2 ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.95
+      },
+      {
+        "title": "Stock market outlook today,30 Nov:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-30-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795999025549.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 06:44:22 +0530",
+        "published_timestamp": "2026-11-30T06:44:22+05:30",
+        "summary": "Indian markets are expected to open higher on Monday, tracking gains across Asian markets and US futures. The Sensex and Nifty fell last week after a four-week rally, but analysts retain a cautiously ",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "Asian market shares extend rally, Nvidia remains a risk",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/asian-market-shares-extend-rally-nvidia-remains-a-risk/articleshow/136278683.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 06:41:22 +0530",
+        "published_timestamp": "2026-11-30T06:41:22+05:30",
+        "summary": "Asian share markets are on the mend as investors re-enter the scene after a turbulent month, albeit with ongoing global economic worries. Nvidia is gearing up for a big developer conference, facing go",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.95
+      },
+      {
+        "title": "Stock recommendations for 30 November from MarketSmith India",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-30-november-from-marketsmith-india-11795999424021.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 06:30:41 +0530",
+        "published_timestamp": "2026-11-30T06:30:41+05:30",
+        "summary": "MarketSmith India reveals its top stock recommendations for today, 30 November. Get expert insights into the best-performing stocks to guide your investment decisions.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Raja Venkatraman recommends three stocks for 30 November",
+        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-30-november-11795999007272.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 06:15:21 +0530",
+        "published_timestamp": "2026-11-30T06:15:21+05:30",
+        "summary": "Market expert Raja Venkatraman shares his top stock picks for 30 November. Here\u2019s his technical outlook and trade strategy.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "See Nifty earnings growth at mid-teens after stellar Q2",
+        "link": "https://www.livemint.com/market/see-nifty-earnings-growth-at-mid-teens-after-stellar-q2-11795936104446.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 06:00:39 +0530",
+        "published_timestamp": "2026-11-30T06:00:39+05:30",
+        "summary": "Ajit Banerjee expects Indian corporate earnings growth to moderate to the mid-teens as broader inflation, higher interest rates and weakening rural demand weigh on consumers. Healthy balance sheets an",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Cult.fit valuation may dip below  \u20b910,000 crore as mutual funds tighten IPO scrutiny",
+        "link": "https://www.livemint.com/market/ipo/cultfit-ipo-size-valuation-mutual-funds-11795939836478.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 06:00:18 +0530",
+        "published_timestamp": "2026-11-30T06:00:18+05:30",
+        "summary": "Buy-side investors are pushing for  \u20b98,000-9,000 crore against a  \u20b912,000 crore-plus ask amid Cultsport loss concerns, potentially delaying the listing to at least the March quarter.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
+        "link": "https://www.livemint.com/market/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data-11795998364902.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 05:56:04 +0530",
+        "published_timestamp": "2026-11-30T05:56:04+05:30",
+        "summary": "Gold extended gains as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "November rally prompts mutual funds to sell equities; BAFs, MAAFs lead the way",
+        "link": "https://www.livemint.com/market/stock-market-news/what-mutual-funds-bought-sold-in-november-11795938955437.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 05:50:17 +0530",
+        "published_timestamp": "2026-11-30T05:50:17+05:30",
+        "summary": "Mutual funds sold  \u20b931,401 crore worth of Indian equities through 25 November, accounting for 57% of the  \u20b955,455 crore sold by large domestic institutional investors, including banks, insurers, mutua",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "Hong Kong\u2019s Bear Turn Leaves Mega Stock Listings Under Water",
+        "link": "https://www.livemint.com/market/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water-11795995161689.html",
+        "source": "Livemint",
+        "published": "Mon, 30 Nov 2026 05:02:41 +0530",
+        "published_timestamp": "2026-11-30T05:02:41+05:30",
+        "summary": "A long slump in Hong Kong shares is casting a shadow over the city\u2019s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
       {
         "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
         "link": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html",
@@ -675,162 +831,6 @@
         "raw_sentiment": -1.0,
         "beta_decay": 1.0,
         "effective_impact": -0.9
-      },
-      {
-        "title": "SEBI planning new exchange for pre-IPO shares; consultation paper soon? What we know from SEBI chief statement",
-        "link": "https://www.livemint.com/market/stock-market-news/sebi-planning-a-new-exchange-for-pre-ipo-shares-consultation-paper-to-be-released-soon-says-chairman-tuhin-kanta-11795865814182.html",
-        "source": "Livemint",
-        "published": "Sat, 28 Nov 2026 17:37:46 +0530",
-        "published_timestamp": "2026-11-28T17:37:46+05:30",
-        "summary": "Pandey further said the proposal is among several initiatives being examined in response to the rapid growth of India's IPO market over the past three to four years",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "Gold jewellery in UAE: Who buys it and what holds shoppers back? Key findings from World Gold Council",
-        "link": "https://www.livemint.com/market/commodities/gold-jewellery-in-uae-who-buys-it-and-what-holds-shoppers-back-key-findings-from-world-gold-council-11795862397741.html",
-        "source": "Livemint",
-        "published": "Sat, 28 Nov 2026 17:04:15 +0530",
-        "published_timestamp": "2026-11-28T17:04:15+05:30",
-        "summary": "The World Gold Council\u2019s findings highlight that gold jewellery remains desirable in the UAE market, yet everyday concerns about price, authenticity, and usability continue to shape purchase decisions",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "Should you buy NSE shares for long-term as NSE overtakes LSE and Deutsche Boerse to become 3rd largest listed exchange",
-        "link": "https://www.livemint.com/market/stock-market-news/nse-overtakes-lse-and-deutsche-boerse-to-become-3rd-largest-listed-exchange-should-you-buy-nse-shares-for-longterm-11795859823253.html",
-        "source": "Livemint",
-        "published": "Sat, 28 Nov 2026 16:36:28 +0530",
-        "published_timestamp": "2026-11-28T16:36:28+05:30",
-        "summary": "According to market experts, NSE's long-term investment proposition is supported by its strong competitive positioning, high operating margins and exposure to India's growing financial markets.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "Mint Money Festival | Why Rajeev Thakkar, S. Naren see FIIs favouring large-cap stocks",
-        "link": "https://www.livemint.com/market/stock-market-news/mint-money-festival-rajeev-thakkar-s-naren-fiis-large-cap-stocks-11795859657012.html",
-        "source": "Livemint",
-        "published": "Sat, 28 Nov 2026 16:29:54 +0530",
-        "published_timestamp": "2026-11-28T16:29:54+05:30",
-        "summary": "CIOs of PPFAS MF, ICICI Pru MF say FIIs are likely to concentrate in India\u2019s largest 50-100 companies, supported by liquidity and factors such as retreating AI trades and lower oil prices. They recomm",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Dalal Street Week Ahead: Nifty faces crucial 26,000\u201326,300 hurdle; eyes further consolidation",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 16:22:36 +0530",
-        "published_timestamp": "2026-11-28T16:22:36+05:30",
-        "summary": "The Nifty declined 0.75% last week, facing resistance near 26,000. Analysts expect continued consolidation, with 26,000\u201326,300 emerging as a crucial resistance zone. A cautiously positive, stock-speci",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "After an 85% surge in 6 months, HSBC sees another 28% upside in jewellery stock Kalyan Jewellers; up 878% in 5 years",
-        "link": "https://www.livemint.com/market/stock-market-news/after-an-85-surge-in-6-months-hsbc-sees-another-28-upside-in-jewellery-stock-kalyan-jewellers-up-878-in-5-years-11795857586886.html",
-        "source": "Livemint",
-        "published": "Sat, 28 Nov 2026 16:18:58 +0530",
-        "published_timestamp": "2026-11-28T16:18:58+05:30",
-        "summary": "HSBC maintains a Buy rating on Kalyan Jewellers, setting a target price of  \u20b9830\u201428% above its recent close. It cites resilient jewellery demand and growth potential from affordable brand ATM, whose s",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 14:01:12 +0530",
-        "published_timestamp": "2026-11-28T14:01:12+05:30",
-        "summary": "Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines. Explore 11 major laggards where institutional investors steadily raised holdings over five qu",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
-      },
-      {
-        "title": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/136241215.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 12:36:28 +0530",
-        "published_timestamp": "2026-11-28T12:36:28+05:30",
-        "summary": "Nine BSE 500 stocks delivered gains in each of the five trading sessions between November 19 and 27, with PB Fintech leading the pack with a 16.66% return. ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
-      },
-      {
-        "title": "LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/lic-portfolio-stocks-10-stocks-where-lic-had-the-highest-stake-in-q2-how-many-do-you-own/slideshow/136241053.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 12:23:47 +0530",
-        "published_timestamp": "2026-11-28T12:23:47+05:30",
-        "summary": "LIC held its highest stakes in 10 listed companies as of September 2026, with IDBI Bank, LIC Housing Finance and ITC among its biggest holdings. Here's the full list. ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
-      },
-      {
-        "title": "Bond market to stay cautious ahead of RBI policy: Equirus",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/bond-market-to-stay-cautious-ahead-of-rbi-policy-equirus/articleshow/136240295.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 11:43:58 +0530",
-        "published_timestamp": "2026-11-28T11:43:58+05:30",
-        "summary": "The bond market is expected to remain cautious due to persistent inflationary pressures and anticipated rate hikes. Analysts predict a 25 basis points hike in the RBI's upcoming monetary policy review",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
-      },
-      {
-        "title": "From war premium to demand concerns: What is driving the sharp fall in crude oil prices?",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/from-war-premium-to-demand-concerns-what-is-driving-the-sharp-fall-in-crude-oil-prices/articleshow/136238953.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 10:35:56 +0530",
-        "published_timestamp": "2026-11-28T10:35:56+05:30",
-        "summary": "Crude oil prices have fallen sharply from their September highs as geopolitical risk premiums fade and concerns over oversupply and slowing demand take centre stage. Rising production from non-OPEC co",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
-      },
-      {
-        "title": "Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/microcap-winners-greaves-cotton-thomas-cook-among-10-stocks-with-gains-of-up-to-50/slideshow/136238905.cms",
-        "source": "Economic Times",
-        "published": "Sat, 28 Nov 2026 10:21:49 +0530",
-        "published_timestamp": "2026-11-28T10:21:49+05:30",
-        "summary": "Ten microcap stocks, led by Greaves Cotton, Thomas Cook India and Tanla Platforms, gained up to 50.21% over two months, outperforming the Nifty Microcap 250's broader decline. ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
       }
     ]
   }
