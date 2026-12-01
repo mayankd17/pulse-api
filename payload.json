@@ -1,48 +1,48 @@
 {
   "exchange_timing": {
-    "ist_time": "2026-11-30 20:21:23 IST",
-    "date_str": "2026-11-30",
-    "is_open": false,
+    "ist_time": "2026-12-01 09:30:36 IST",
+    "date_str": "2026-12-01",
+    "is_open": true,
     "is_weekend": false,
     "is_holiday": false,
     "holiday_name": "",
-    "last_session_date": "2026-11-30",
-    "status_label": "MARKET CLOSED: OFF-HOURS",
-    "notice": "MARKET OFF TODAY (MARKET CLOSED: OFF-HOURS). Baseline established from 2026-11-30 session. Off-market news & global cues monitored with zero weekend decay."
+    "last_session_date": "2026-12-01",
+    "status_label": "LIVE TRADING SESSION",
+    "notice": "Trading is active."
   },
   "speedometer": {
-    "score": 36.8,
+    "score": 43.4,
     "regime": "Balanced Neutral",
     "en": {
-      "summary": "Nifty at 26150.55 (MARKET CLOSED: OFF-HOURS). Volatility Index is 16.16 with Put-Call Ratio of 0.771.",
+      "summary": "Nifty at 26061.35 (LIVE TRADING SESSION). Volatility Index is 15.96 with Put-Call Ratio of 0.771.",
       "why": "FII futures long ratio is suppressed at 11.2% vs Retail at 83.9%. Net institutional flow shows -245.5 Cr distribution.",
-      "what_to_do": "Maintain 35% liquid cash. Set opportunistic SIP deployment factor to 1.13x."
+      "what_to_do": "Maintain 35% liquid cash. Set opportunistic SIP deployment factor to 1.07x."
     },
     "hi": {
-      "summary": "\u0928\u093f\u092b\u094d\u091f\u0940 26150.55 \u092a\u0930 \u0939\u0948 (MARKET CLOSED: OFF-HOURS)\u0964 VIX 16.16 \u0914\u0930 \u092a\u0941\u091f-\u0915\u0949\u0932 \u0930\u0947\u0936\u093f\u092f\u094b 0.771 \u092a\u0930 \u0939\u0948\u0964",
+      "summary": "\u0928\u093f\u092b\u094d\u091f\u0940 26061.35 \u092a\u0930 \u0939\u0948 (LIVE TRADING SESSION)\u0964 VIX 15.96 \u0914\u0930 \u092a\u0941\u091f-\u0915\u0949\u0932 \u0930\u0947\u0936\u093f\u092f\u094b 0.771 \u092a\u0930 \u0939\u0948\u0964",
       "why": "FII \u0932\u0949\u0928\u094d\u0917 \u0905\u0928\u0941\u092a\u093e\u0924 \u0915\u0947\u0935\u0932 11.2% \u0939\u0948 \u091c\u092c\u0915\u093f \u0930\u093f\u091f\u0947\u0932 83.9% \u0932\u0949\u0928\u094d\u0917 \u0939\u0948\u0964 \u0938\u0902\u0938\u094d\u0925\u093e\u0917\u0924 \u092c\u093f\u0915\u0935\u093e\u0932\u0940 -245.5 Cr \u0939\u0948\u0964",
-      "what_to_do": "\u0915\u0948\u0936 \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916\u0947\u0902 \u0914\u0930 SIP \u092e\u0932\u094d\u091f\u0940\u092a\u094d\u0932\u093e\u092f\u0930 1.13x \u0930\u0916\u0947\u0902\u0964"
+      "what_to_do": "\u0915\u0948\u0936 \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916\u0947\u0902 \u0914\u0930 SIP \u092e\u0932\u094d\u091f\u0940\u092a\u094d\u0932\u093e\u092f\u0930 1.07x \u0930\u0916\u0947\u0902\u0964"
     }
   },
   "action_playbook": {
     "falling_market_strategy": {
-      "en": "Deploy Bear Put Spreads targeting Max Pain 26100.",
-      "hi": "\u0938\u094d\u091f\u094d\u0930\u093e\u0907\u0915 26100 \u0915\u094b \u0932\u0915\u094d\u0937\u094d\u092f \u0915\u0930\u0924\u0947 \u0939\u0941\u090f \u092c\u0947\u092f\u0930 \u092a\u0941\u091f \u0938\u094d\u092a\u094d\u0930\u0947\u0921 \u0932\u0917\u093e\u090f\u0902\u0964"
+      "en": "Deploy Bear Put Spreads targeting Max Pain 26000.",
+      "hi": "\u0938\u094d\u091f\u094d\u0930\u093e\u0907\u0915 26000 \u0915\u094b \u0932\u0915\u094d\u0937\u094d\u092f \u0915\u0930\u0924\u0947 \u0939\u0941\u090f \u092c\u0947\u092f\u0930 \u092a\u0941\u091f \u0938\u094d\u092a\u094d\u0930\u0947\u0921 \u0932\u0917\u093e\u090f\u0902\u0964"
     },
     "rising_market_strategy": {
       "en": "Ride confirmed momentum with trailing stop under previous 15-min candle.",
       "hi": "15-\u092e\u093f\u0928\u091f \u0915\u0947 \u0915\u0948\u0902\u0921\u0932 \u0932\u094b \u092a\u0930 \u0938\u094d\u091f\u0949\u092a\u0932\u0949\u0938 \u0915\u0947 \u0938\u093e\u0925 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0915\u0930\u0947\u0902\u0964"
     },
     "sideways_market_strategy": {
-      "en": "Sell Iron Condors centered around Max Pain 26100.",
-      "hi": "\u0938\u094d\u091f\u094d\u0930\u093e\u0907\u0915 26100 \u0915\u0947 \u0907\u0930\u094d\u0926-\u0917\u093f\u0930\u094d\u0926 \u0906\u092f\u0930\u0928 \u0915\u094b\u0902\u0921\u094b\u0930 \u092c\u0928\u093e\u090f\u0902\u0964"
+      "en": "Sell Iron Condors centered around Max Pain 26000.",
+      "hi": "\u0938\u094d\u091f\u094d\u0930\u093e\u0907\u0915 26000 \u0915\u0947 \u0907\u0930\u094d\u0926-\u0917\u093f\u0930\u094d\u0926 \u0906\u092f\u0930\u0928 \u0915\u094b\u0902\u0921\u094b\u0930 \u092c\u0928\u093e\u090f\u0902\u0964"
     },
     "allocation_percentages": {
       "cash_liquid_pct": 45,
       "defensive_hedges_pct": 20,
       "selective_equity_pct": 35
     },
-    "multiplier": 1.13
+    "multiplier": 1.07
   },
   "trap_radar": {
     "active_trap": "CRITICAL: Severe Bull Trap (Retail Long vs Institutional Short)",
@@ -59,44 +59,44 @@
   },
   "institutional_microstructure_suite": {
     "large_deals_summary": "Net Flow: -245.5 Cr (Institutional Net Selling)",
-    "max_pain_gravity": "Options pin concentrated at strike 26100 (Gravity Delta: 51 pts)",
-    "order_absorption_status": "Wick-to-Body Skew: 0.15 | Amihud Ratio: 0.0001"
+    "max_pain_gravity": "Options pin concentrated at strike 26000 (Gravity Delta: 61 pts)",
+    "order_absorption_status": "Wick-to-Body Skew: 3.59 | Amihud Ratio: 0.0001"
   },
   "detailed_multi_horizon": {
     "7_days": {
-      "score": 34,
+      "score": 41,
       "verdict": "Consolidation Corridor",
-      "target_range": "25250.5 - 27050.5",
-      "downside_prob_pct": 58,
-      "upside_prob_pct": 42,
+      "target_range": "25166.3 - 26956.4",
+      "downside_prob_pct": 45,
+      "upside_prob_pct": 55,
       "en": {
-        "rationale": "ATR (360.0 pts) and Parkinson (13.27%) volatility bounds.",
+        "rationale": "ATR (358.01 pts) and Parkinson (13.17%) volatility bounds.",
         "action": "Avoid chasing breakout spikes; sell premium out-of-the-money."
       },
       "hi": {
-        "rationale": "ATR (360.0) \u0906\u0927\u093e\u0930\u093f\u0924 \u0926\u093e\u092f\u0930\u093e\u0964",
+        "rationale": "ATR (358.01) \u0906\u0927\u093e\u0930\u093f\u0924 \u0926\u093e\u092f\u0930\u093e\u0964",
         "action": "\u090a\u092a\u0930\u0940 \u0938\u094d\u0924\u0930\u094b\u0902 \u092a\u0930 \u0928\u0908 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0938\u0947 \u092c\u091a\u0947\u0902\u0964"
       }
     },
     "30_days": {
-      "score": 39,
+      "score": 46,
       "verdict": "SMA-50 Mean Reversion",
-      "target_range": "24437.0 - 27065.8",
+      "target_range": "24421.1 - 26973.5",
       "downside_prob_pct": 55,
       "upside_prob_pct": 45,
       "en": {
-        "rationale": "Mean-reversion pull towards 50-day moving average (23720.81).",
+        "rationale": "Mean-reversion pull towards 50-day moving average (23777.68).",
         "action": "Rebalance high-beta equities if extension exceeds 3% from SMA-50."
       },
       "hi": {
-        "rationale": "50-\u0926\u093f\u0928 \u0915\u0947 \u0914\u0938\u0924 (23720.81) \u0915\u0940 \u0924\u0930\u092b \u0932\u094c\u091f\u0928\u0947 \u0915\u093e \u0905\u0928\u0941\u092e\u093e\u0928\u0964",
+        "rationale": "50-\u0926\u093f\u0928 \u0915\u0947 \u0914\u0938\u0924 (23777.68) \u0915\u0940 \u0924\u0930\u092b \u0932\u094c\u091f\u0928\u0947 \u0915\u093e \u0905\u0928\u0941\u092e\u093e\u0928\u0964",
         "action": "\u0914\u0938\u0924 \u0938\u0947 \u092c\u0939\u0941\u0924 \u0926\u0942\u0930 \u091c\u093e\u0928\u0947 \u092a\u0930 \u092e\u0941\u0928\u093e\u092b\u093e \u092c\u093e\u0902\u0927\u0947\u0902\u0964"
       }
     },
     "3_months": {
       "score": 54,
       "verdict": "Corporate EPS Horizon",
-      "target_range": "24581.5 - 28111.8",
+      "target_range": "24497.7 - 28016.0",
       "downside_prob_pct": 42,
       "upside_prob_pct": 58,
       "en": {
@@ -111,7 +111,7 @@
     "6_months": {
       "score": 58,
       "verdict": "Monetary Policy Corridor",
-      "target_range": "23797.0 - 29680.9",
+      "target_range": "23715.8 - 29579.6",
       "downside_prob_pct": 38,
       "upside_prob_pct": 62,
       "en": {
@@ -126,7 +126,7 @@
     "1_year": {
       "score": 65,
       "verdict": "Structural GDP 6.5% + EPS Expansion",
-      "target_range": "23012.5 - 31903.7",
+      "target_range": "22934.0 - 31794.8",
       "downside_prob_pct": 30,
       "upside_prob_pct": 70,
       "en": {
@@ -142,10 +142,10 @@
   "sector_analysis": [
     {
       "sector": "BANK",
-      "score": 54,
+      "score": 55,
       "trend": "Bullish",
-      "target": "20D SMA: 60616.33",
-      "why": "5D RS vs Nifty: +1.40%",
+      "target": "20D SMA: 61109.12",
+      "why": "5D RS vs Nifty: +1.66%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
@@ -153,74 +153,74 @@
       "sector": "IT",
       "score": 60,
       "trend": "Bullish",
-      "target": "20D SMA: 32254.23",
-      "why": "5D RS vs Nifty: +2.88%",
+      "target": "20D SMA: 32277.58",
+      "why": "5D RS vs Nifty: +3.03%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "AUTO",
-      "score": 45,
+      "score": 49,
       "trend": "Bullish",
-      "target": "20D SMA: 27745.7",
-      "why": "5D RS vs Nifty: -1.24%",
+      "target": "20D SMA: 27909.34",
+      "why": "5D RS vs Nifty: -0.10%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "METAL",
-      "score": 47,
+      "score": 64,
       "trend": "Bearish",
-      "target": "20D SMA: 12274.28",
-      "why": "5D RS vs Nifty: -0.67%",
+      "target": "20D SMA: 12285.61",
+      "why": "5D RS vs Nifty: +4.08%",
       "en_action": "Underperforming; hold defensive hedges",
       "hi_action": "\u0915\u092e\u091c\u094b\u0930\u0940 \u0939\u0948; \u0928\u0908 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0938\u0947 \u092c\u091a\u0947\u0902"
     },
     {
       "sector": "PHARMA",
-      "score": 60,
+      "score": 58,
       "trend": "Bullish",
-      "target": "20D SMA: 28272.88",
-      "why": "5D RS vs Nifty: +2.92%",
+      "target": "20D SMA: 28394.81",
+      "why": "5D RS vs Nifty: +2.42%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "FMCG",
-      "score": 52,
+      "score": 46,
       "trend": "Bullish",
-      "target": "20D SMA: 47358.49",
-      "why": "5D RS vs Nifty: +0.61%",
+      "target": "20D SMA: 47653.18",
+      "why": "5D RS vs Nifty: -0.94%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "ENERGY",
-      "score": 50,
+      "score": 58,
       "trend": "Bullish",
-      "target": "20D SMA: 36936.22",
-      "why": "5D RS vs Nifty: +0.23%",
+      "target": "20D SMA: 37062.41",
+      "why": "5D RS vs Nifty: +2.56%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     }
   ],
   "portfolio_gps": {
-    "dynamic_sip_multiplier": 1.13,
+    "dynamic_sip_multiplier": 1.07,
     "lot_size": 25,
-    "nifty_lot_value": 653763,
+    "nifty_lot_value": 651533,
     "cascade_risk_pct": 95
   },
   "master_16_factor_audit": {
     "regime_mode": "Balanced Equilibrium Regime",
     "sub_scores": {
       "S1_Derivatives": 13.2,
-      "S2_Volatility": 53.4,
-      "S3_Options_Gamma": 36.0,
+      "S2_Volatility": 59.5,
+      "S3_Options_Gamma": 35.5,
       "S4_Large_Deals": 25.4,
       "S5_Macro_Stress": 0.0,
-      "S6_Sector_Breadth": 58.8,
-      "S7_Order_Absorption": 28.8,
-      "S8_Lead_Lag_Gap": 86.5
+      "S6_Sector_Breadth": 68.2,
+      "S7_Order_Absorption": 100.0,
+      "S8_Lead_Lag_Gap": 86.6
     },
     "active_weights": {
       "w1_Derivatives": "20%",
@@ -232,30 +232,30 @@
       "w7_Order_Absorption": "10%",
       "w8_Lead_Lag_Gap": "5%"
     },
-    "news_vector_delta": 2.16,
-    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d753.4) + (0.15\u00d736.0) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d758.8) + (0.1\u00d728.8) + (0.05\u00d786.5) + +2.16 = 36.8"
+    "news_vector_delta": -0.6,
+    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d759.5) + (0.15\u00d735.5) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d768.2) + (0.1\u00d7100.0) + (0.05\u00d786.6) + -0.60 = 43.4"
   },
   "raw_scraped_data_feed": {
     "macro": {
-      "nifty_close": 26150.55,
-      "nifty_1d_pct": 2.12,
-      "nifty_50_sma": 23720.81,
-      "nifty_200_sma": 24005.19,
-      "atr_14": 360.0,
-      "india_vix": 16.16,
-      "vix_30d_mean": 16.1,
-      "vix_z_score_30d": 0.06,
-      "parkinson_volatility": 13.27,
+      "nifty_close": 26061.35,
+      "nifty_1d_pct": -0.34,
+      "nifty_50_sma": 23777.68,
+      "nifty_200_sma": 24007.28,
+      "atr_14": 358.01,
+      "india_vix": 15.96,
+      "vix_30d_mean": 16.17,
+      "vix_z_score_30d": -0.22,
+      "parkinson_volatility": 13.17,
       "amihud_illiquidity": 0.0001,
-      "brent_crude_usd": 89.08,
-      "brent_1d_pct": -6.66,
-      "usdinr": 92.32,
-      "us_10y_yield": 4.95,
-      "sp500_close": 7340.39,
-      "sp500_1d_pct": 0.59,
-      "dxy_close": 104.42,
-      "dxy_1d_pct": 0.39,
-      "last_active_session_date": "2026-11-30"
+      "brent_crude_usd": 89.31,
+      "brent_1d_pct": -6.42,
+      "usdinr": 91.55,
+      "us_10y_yield": 4.92,
+      "sp500_close": 7344.73,
+      "sp500_1d_pct": 0.65,
+      "dxy_close": 104.34,
+      "dxy_1d_pct": 0.32,
+      "last_active_session_date": "2026-12-01"
     },
     "derivatives": {
       "is_live_nse": false,
@@ -271,8 +271,8 @@
       "total_ce_oi": 48640000,
       "pcr_oi": 0.771,
       "pcr_vol": 0.771,
-      "max_pain_strike": 26100,
-      "strike_gravity_delta": 51
+      "max_pain_strike": 26000,
+      "strike_gravity_delta": 61
     },
     "options_microstructure": {
       "is_live_nse": false,
@@ -288,8 +288,8 @@
       "total_ce_oi": 48640000,
       "pcr_oi": 0.771,
       "pcr_vol": 0.771,
-      "max_pain_strike": 26100,
-      "strike_gravity_delta": 51
+      "max_pain_strike": 26000,
+      "strike_gravity_delta": 61
     },
     "large_deals": {
       "net_institutional_flow_cr": -245.5,
@@ -299,19 +299,279 @@
       "recent_deals": []
     },
     "order_absorption": {
-      "wick_to_body_ratio": 0.15,
+      "wick_to_body_ratio": 3.59,
       "candle_sign": 1.0,
       "amihud_ratio": 0.0001
     },
     "lead_lag_forecast": {
       "gap_bias": "Bullish Gap-Up",
       "expected_gap_points": 183,
-      "net_macro_lead_pct": 1.461,
-      "sp500_change_pct": 0.59,
-      "dxy_change_pct": 0.39,
-      "crude_change_pct": -6.66
+      "net_macro_lead_pct": 1.465,
+      "sp500_change_pct": 0.65,
+      "dxy_change_pct": 0.32,
+      "crude_change_pct": -6.42
     },
     "news_items": [
+      {
+        "title": "Stock to buy: Up 15% in one month! Jefferies India sees 23% more gains for Axis Bank shareholders | Target, rationale",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-to-buy-up-15-in-one-month-jefferies-india-sees-23-more-gains-for-axis-bank-shareholders-target-rationale-11796094379626.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 09:05:10 +0530",
+        "published_timestamp": "2026-12-01T09:05:10+05:30",
+        "summary": "Stock to buy: Jefferies India report has given Axis Bank share price target of  \u20b91,710 per share",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.99,
+        "effective_impact": 0.892
+      },
+      {
+        "title": "Ather Energy among 4 stocks to close over 2.5% above VWAP",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ather-energy-among-4-stocks-to-close-over-2-5-above-vwap/slideshow/136312663.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 09:04:49 +0530",
+        "published_timestamp": "2026-12-01T09:04:49+05:30",
+        "summary": "Four Nifty 500 stocks closed more than 2.5% above their respective volume-weighted average prices (VWAPs) on November 30. Samvardhana Motherson International, Divi's Laboratories, Ather Energy and Syr",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.99,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "MCX Gold prices crash 20% in 3 months: What should investors do amid rate fluctuations? Average, hold or book losses?",
+        "link": "https://www.livemint.com/market/commodities/mcx-gold-prices-crash-20-in-3-months-what-should-investors-do-amid-rate-fluctuations-average-hold-or-book-losses-11796094177685.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 09:03:12 +0530",
+        "published_timestamp": "2026-12-01T09:03:12+05:30",
+        "summary": "MCX gold has fallen sharply in recent months amid a stronger dollar, elevated bond yields and uncertainty over US interest rates. Analysts advise long-term investors to avoid panic selling and conside",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": -1.0,
+        "beta_decay": 0.99,
+        "effective_impact": -0.892
+      },
+      {
+        "title": "Gold starts December on weak note, silver steady as dollar strengthens: Gold Silver Rates Live Updates",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-1st-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136312470.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 09:02:25 +0530",
+        "published_timestamp": "2026-12-01T09:02:25+05:30",
+        "summary": " ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": -1.0,
+        "beta_decay": 0.99,
+        "effective_impact": -0.941
+      },
+      {
+        "title": "Positive breakout as these 4 stocks close above their 200-DMA",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-as-these-4-stocks-close-above-their-200-dma/slideshow/136312586.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 09:00:07 +0530",
+        "published_timestamp": "2026-12-01T09:00:07+05:30",
+        "summary": "Four Nifty 500 stocks gained over 5% on November 30, 2026, and closed above their respective 200-day moving averages. JSW Cement, Siemens Energy India, NHPC and Sobha featured in the technical scan, i",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.99,
+        "effective_impact": 0.94
+      },
+      {
+        "title": "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb",
+        "link": "https://www.livemint.com/market/morgan-stanley-sees-asean-stock-opportunity-despite-us-chip-curb-11796093837003.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 08:27:16 +0530",
+        "published_timestamp": "2026-12-01T08:27:16+05:30",
+        "summary": "Morgan Stanley warned that tougher US chip curbs could dent Southeast Asia\u2019s economic growth through 2028, but said the resulting slowdown could offer buying opportunities in regional stocks.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.98,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
+        "link": "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 08:23:57 +0530",
+        "published_timestamp": "2026-12-01T08:23:57+05:30",
+        "summary": "GIFT Nifty futures were at 26,094 points as of 7:51 a.m. IST, indicating a muted start for the benchmark Nifty 50 index, which closed at 26,150.55 on Monday.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.98,
+        "effective_impact": 0.88
+      },
+      {
+        "title": "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy\u2019s in focus on 1 December",
+        "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-tata-group-cos-tech-mahindra-power-grid-ncc-dr-reddy-s-in-focus-on-1-december-11796090198753.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 08:19:16 +0530",
+        "published_timestamp": "2026-12-01T08:19:16+05:30",
+        "summary": "Indian markets may open subdued on Tuesday despite Monday\u2019s strong rally, which lifted the Nifty 50 and Sensex to their biggest monthly gains in more than six years. Key company updates include Tata S",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.98,
+        "effective_impact": 0.879
+      },
+      {
+        "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 07:38:52 +0530",
+        "published_timestamp": "2026-12-01T07:38:52+05:30",
+        "summary": "Oil prices have experienced a modest uptick as ongoing assaults in the Strait of Hormuz continue to influence the market dynamics. Brent crude futures spiked by 22 cents, reaching $90.66 a barrel. Mea",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.96,
+        "effective_impact": 0.915
+      },
+      {
+        "title": "NSE index option volumes hit 8-month high in November",
+        "link": "https://www.livemint.com/market/stock-market-news/nse-index-options-nifty-bank-nifty-options-volumes-fpi-foreign-portfolio-investors-short-covering-derivatives-11796062527007.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 07:37:03 +0530",
+        "published_timestamp": "2026-12-01T07:37:03+05:30",
+        "summary": "Unprecedented FPI buying on cooling tech trade and falling oil prices fuel rally in Nifty options, lifting turnover to an eight-month high. Last week of CAS -based derivatives settlement underway.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.96,
+        "effective_impact": 0.867
+      },
+      {
+        "title": "Dollar hovers near 20-month high ahead of US labour data",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 07:36:57 +0530",
+        "published_timestamp": "2026-12-01T07:36:57+05:30",
+        "summary": "With traders on edge for significant labor data and an upcoming Federal Reserve meeting, the US dollar is close to touching a 20-month high. The euro has fallen to its lowest level since early April 2",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.96,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Gold eases as firm dollar, Fed-hike bets weigh",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 07:34:18 +0530",
+        "published_timestamp": "2026-12-01T07:34:18+05:30",
+        "summary": "Gold prices edged lower as the dollar strengthened, seeing a decline of 0.4% in spot gold and 0.8% in futures, amidst fluctuating market conditions. Meanwhile, global stock markets ended November on a",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.96,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
+        "link": "https://www.livemint.com/market/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets-11796090026196.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 07:23:45 +0530",
+        "published_timestamp": "2026-12-01T07:23:45+05:30",
+        "summary": "South Korea\u2019s interest-rate swap curve has inverted for the first time in two years, as traders bet the central bank is nearing the end of its policy tightening cycle after raising interest rates for ",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.96,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Stock Market Live Updates: Sensex falls over 100 pts in pre-opening session, Nifty below 26,050",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 07:14:30 +0530",
+        "published_timestamp": "2026-12-01T07:14:30+05:30",
+        "summary": " ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": -1.0,
+        "beta_decay": 0.96,
+        "effective_impact": -0.908
+      },
+      {
+        "title": "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price",
+        "link": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 06:56:40 +0530",
+        "published_timestamp": "2026-12-01T06:56:40+05:30",
+        "summary": "Sensex and Nifty may open flat to lower Tuesday amid mixed global cues, after posting their strongest monthly gains in over six years. Analysts recommend Divi\u2019s Laboratories, ICICI Bank and Oberoi Rea",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.95,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "India Rebound Sets IPO Market on Course for Record December Rush",
+        "link": "https://www.livemint.com/market/india-rebound-sets-ipo-market-on-course-for-record-december-rush-11796088175875.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 06:52:55 +0530",
+        "published_timestamp": "2026-12-01T06:52:55+05:30",
+        "summary": "A rebound in Indian stocks is prompting companies and their bankers to accelerate initial public offerings, with a fresh wave of deals heading to the market in December.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.95,
+        "effective_impact": 0.854
+      },
+      {
+        "title": "Stock market outlook today,1 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-1-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796085221564.html",
+        "source": "Livemint",
+        "published": "Tue, 01 Dec 2026 06:35:37 +0530",
+        "published_timestamp": "2026-12-01T06:35:37+05:30",
+        "summary": "Indian stocks may open flat to lower on mixed global cues after the Sensex and Nifty surged to 11-month highs on Monday. Analysts see support near 26,000 for the Nifty and say sustained gains could ta",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.94,
+        "effective_impact": 0.849
+      },
+      {
+        "title": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-update-asian-stocks-rise-on-ai-trade-bonds-hold-losses/articleshow/136310759.cms",
+        "source": "Economic Times",
+        "published": "Tue, 01 Dec 2026 06:30:13 +0530",
+        "published_timestamp": "2026-12-01T06:30:13+05:30",
+        "summary": "MSCI Inc.\u2019s index for Asia Pacific shares rose 0.4%, led by gains in South Korean equities. Sentiment toward stocks remained firm as US equity-index futures climbed 0.2% early Tuesday. That came after",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": -1.0,
+        "beta_decay": 0.94,
+        "effective_impact": -0.895
+      },
+      {
+        "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 22:18:14 +0530",
+        "published_timestamp": "2026-11-30T22:18:14+05:30",
+        "summary": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templet",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 0.8,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
+        "source": "Economic Times",
+        "published": "Mon, 30 Nov 2026 21:11:05 +0530",
+        "published_timestamp": "2026-11-30T21:11:05+05:30",
+        "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 0.78,
+        "effective_impact": 0.742
+      },
       {
         "title": "Tata Chemicals, Tata Motors, Tata Power shares in focus after Tata Sons board approves listing plans | Details here",
         "link": "https://www.livemint.com/market/stock-market-news/tata-chemicals-tata-motors-tata-power-shares-in-focus-after-tata-sons-board-approves-listing-plans-details-here-11796046078572.html",
@@ -322,7 +582,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.76,
         "effective_impact": 0.0
       },
       {
@@ -335,8 +595,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.74,
+        "effective_impact": 0.707
       },
       {
         "title": "5 bold predictions on AI, gold prices, Anthropic, Nvidia and real estate - Interesting forecast by ex-OpenAI Researcher",
@@ -348,7 +608,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.74,
         "effective_impact": 0.0
       },
       {
@@ -361,8 +621,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.74,
+        "effective_impact": 0.668
       },
       {
         "title": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
@@ -374,8 +634,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.73,
+        "effective_impact": 0.696
       },
       {
         "title": "Bosch stock split, bonus issue 2026: Stock hits all-time high today | Here's record date, returns and other key details",
@@ -387,8 +647,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.73,
+        "effective_impact": 0.653
       },
       {
         "title": "Buy or sell? Godfrey Phillips India shares rise 7% as Lalit Modi declares thaw in dispute with mother Bina Modi",
@@ -400,7 +660,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.71,
         "effective_impact": 0.0
       },
       {
@@ -413,8 +673,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.71,
+        "effective_impact": 0.636
       },
       {
         "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
@@ -426,7 +686,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.71,
         "effective_impact": 0.0
       },
       {
@@ -439,7 +699,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.69,
         "effective_impact": 0.0
       },
       {
@@ -452,8 +712,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.69,
+        "effective_impact": 0.621
       },
       {
         "title": "Gold and silver ETFs decline amid precious metals selloff: Key things and levels investors should watch",
@@ -465,8 +725,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.69,
+        "effective_impact": 0.62
       },
       {
         "title": "Bull trend on Dalal Street! Sensex rises 1,682 points, Nifty at 26K \u2014 why is market rising today? 3 reasons to explain",
@@ -478,8 +738,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.69,
+        "effective_impact": 0.619
       },
       {
         "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
@@ -491,8 +751,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.68,
+        "effective_impact": 0.647
       },
       {
         "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
@@ -504,8 +764,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.68,
+        "effective_impact": 0.644
       },
       {
         "title": "European shares gain on tech boost, Spain election optimism",
@@ -517,8 +777,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.68,
+        "effective_impact": 0.644
       },
       {
         "title": "Zydus Lifesciences\u2019 US ambition faces a clearance test for saroglitazar",
@@ -530,7 +790,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.68,
         "effective_impact": 0.0
       },
       {
@@ -543,8 +803,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.68,
+        "effective_impact": 0.609
       },
       {
         "title": "HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting",
@@ -556,8 +816,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.68,
+        "effective_impact": 0.609
       },
       {
         "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
@@ -569,267 +829,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Multibagger stock to buy: Up 130% in 6 months! Chemical stock hits 52-week high logging 6% intraday gain; do you own?",
-        "link": "https://www.livemint.com/market/stock-market-news/multibagger-stock-to-buy-up-130-in-6-months-chemical-stock-hits-52-week-high-logging-6-intraday-gain-do-you-own-11796023027810.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 13:39:04 +0530",
-        "published_timestamp": "2026-11-30T13:39:04+05:30",
-        "summary": "Multibagger chemical stock today opened with an upside gap at  \u20b9112 and touched an intraday high of  \u20b9117.66 per share, logging an intraday gain of over 6%",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 13:38:49 +0530",
-        "published_timestamp": "2026-11-30T13:38:49+05:30",
-        "summary": "Seven IPOs, including Encube Ethicals, Swara Baby Products and Integris Medtech, will open for subscription this week, seeking to raise a combined Rs 5,122 crore across mainboard and SME segments. ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
-      },
-      {
-        "title": "HUL Share Price Live Updates: HUL Stock Price History",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136285202.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 12:18:30 +0530",
-        "published_timestamp": "2026-11-30T12:18:30+05:30",
-        "summary": " ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.85,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 12:06:10 +0530",
-        "published_timestamp": "2026-11-30T12:06:10+05:30",
-        "summary": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value. ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 0.85,
-        "effective_impact": -0.805
-      },
-      {
-        "title": "India\u2019s richest state said to file $1 billion utility IPO soon",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 11:55:07 +0530",
-        "published_timestamp": "2026-11-30T11:55:07+05:30",
-        "summary": "Maharashtra State Electricity Distribution Co. (MSEDCL) is likely to file its draft papers for an IPO as early as this week, which could raise up to $1 billion. The proposed offer is expected to be en",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.84,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 11:32:25 +0530",
-        "published_timestamp": "2026-11-30T11:32:25+05:30",
-        "summary": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains. ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.84,
-        "effective_impact": 0.796
-      },
-      {
-        "title": "Wheat rises on supply woes, firm demand",
-        "link": "https://www.livemint.com/market/wheat-rises-on-supply-woes-firm-demand-11796002481387.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 07:04:41 +0530",
-        "published_timestamp": "2026-11-30T07:04:41+05:30",
-        "summary": "GLOBAL-GRAINS/:GRAINS-Wheat rises on supply woes, firm demand",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.77,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Siemens Energy charged by transmission investment cycle",
-        "link": "https://www.livemint.com/market/mark-to-market/siemens-energy-results-share-price-siemens-power-transmission-india-11795922408071.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 07:00:45 +0530",
-        "published_timestamp": "2026-11-30T07:00:45+05:30",
-        "summary": "Siemens Energy is benefiting from rising investment in power transmission infrastructure in India and overseas, with transmission constituting about 72% of the outstanding order book.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.77,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Cement companies expect higher H2 growth on housing, infra push",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 06:57:16 +0530",
-        "published_timestamp": "2026-11-30T06:57:16+05:30",
-        "summary": "Cement manufacturers expect robust growth and margins in the second half of FY27 due to increased construction activity. Companies like UltraTech Cement and Ambuja Cements reported sales growth in Q2 ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.76,
-        "effective_impact": 0.727
-      },
-      {
-        "title": "Stock market outlook today,30 Nov:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-30-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795999025549.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 06:44:22 +0530",
-        "published_timestamp": "2026-11-30T06:44:22+05:30",
-        "summary": "Indian markets are expected to open higher on Monday, tracking gains across Asian markets and US futures. The Sensex and Nifty fell last week after a four-week rally, but analysts retain a cautiously ",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.76,
-        "effective_impact": 0.685
-      },
-      {
-        "title": "Asian market shares extend rally, Nvidia remains a risk",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/asian-market-shares-extend-rally-nvidia-remains-a-risk/articleshow/136278683.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 06:41:22 +0530",
-        "published_timestamp": "2026-11-30T06:41:22+05:30",
-        "summary": "Asian share markets are on the mend as investors re-enter the scene after a turbulent month, albeit with ongoing global economic worries. Nvidia is gearing up for a big developer conference, facing go",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.76,
-        "effective_impact": 0.723
-      },
-      {
-        "title": "Stock recommendations for 30 November from MarketSmith India",
-        "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-30-november-from-marketsmith-india-11795999424021.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 06:30:41 +0530",
-        "published_timestamp": "2026-11-30T06:30:41+05:30",
-        "summary": "MarketSmith India reveals its top stock recommendations for today, 30 November. Get expert insights into the best-performing stocks to guide your investment decisions.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.76,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Raja Venkatraman recommends three stocks for 30 November",
-        "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-30-november-11795999007272.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 06:15:21 +0530",
-        "published_timestamp": "2026-11-30T06:15:21+05:30",
-        "summary": "Market expert Raja Venkatraman shares his top stock picks for 30 November. Here\u2019s his technical outlook and trade strategy.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.75,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "See Nifty earnings growth at mid-teens after stellar Q2",
-        "link": "https://www.livemint.com/market/see-nifty-earnings-growth-at-mid-teens-after-stellar-q2-11795936104446.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 06:00:39 +0530",
-        "published_timestamp": "2026-11-30T06:00:39+05:30",
-        "summary": "Ajit Banerjee expects Indian corporate earnings growth to moderate to the mid-teens as broader inflation, higher interest rates and weakening rural demand weigh on consumers. Healthy balance sheets an",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.75,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Cult.fit valuation may dip below  \u20b910,000 crore as mutual funds tighten IPO scrutiny",
-        "link": "https://www.livemint.com/market/ipo/cultfit-ipo-size-valuation-mutual-funds-11795939836478.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 06:00:18 +0530",
-        "published_timestamp": "2026-11-30T06:00:18+05:30",
-        "summary": "Buy-side investors are pushing for  \u20b98,000-9,000 crore against a  \u20b912,000 crore-plus ask amid Cultsport loss concerns, potentially delaying the listing to at least the March quarter.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.75,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
-        "link": "https://www.livemint.com/market/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data-11795998364902.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 05:56:04 +0530",
-        "published_timestamp": "2026-11-30T05:56:04+05:30",
-        "summary": "Gold extended gains as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.75,
-        "effective_impact": 0.674
-      },
-      {
-        "title": "November rally prompts mutual funds to sell equities; BAFs, MAAFs lead the way",
-        "link": "https://www.livemint.com/market/stock-market-news/what-mutual-funds-bought-sold-in-november-11795938955437.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 05:50:17 +0530",
-        "published_timestamp": "2026-11-30T05:50:17+05:30",
-        "summary": "Mutual funds sold  \u20b931,401 crore worth of Indian equities through 25 November, accounting for 57% of the  \u20b955,455 crore sold by large domestic institutional investors, including banks, insurers, mutua",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 0.75,
-        "effective_impact": 0.673
-      },
-      {
-        "title": "Hong Kong\u2019s Bear Turn Leaves Mega Stock Listings Under Water",
-        "link": "https://www.livemint.com/market/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water-11795995161689.html",
-        "source": "Livemint",
-        "published": "Mon, 30 Nov 2026 05:02:41 +0530",
-        "published_timestamp": "2026-11-30T05:02:41+05:30",
-        "summary": "A long slump in Hong Kong shares is casting a shadow over the city\u2019s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.74,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
-        "link": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 20:45:00 +0530",
-        "published_timestamp": "2026-11-29T20:45:00+05:30",
-        "summary": "Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.62,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Zee Entertainment share buyback: Here's the date, buyback price and other details; should you participate or not?",
-        "link": "https://www.livemint.com/market/stock-market-news/zee-entertainment-share-buyback-heres-the-date-buyback-price-and-other-details-should-you-participate-or-not-11795961510625.html",
-        "source": "Livemint",
-        "published": "Sun, 29 Nov 2026 20:00:57 +0530",
-        "published_timestamp": "2026-11-29T20:00:57+05:30",
-        "summary": "Zee Entertainment share buyback: The company's buyback will open on December 1, 2026, and close on December 7, 2026. With Zee Entertainment shares closed at  \u20b967, the buyback price represents a premiu",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 0.61,
+        "beta_decay": 0.67,
         "effective_impact": 0.0
       }
     ]

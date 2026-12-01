@@ -1,5 +1,30 @@
 [
   {
+    "timestamp": "2026-12-01 09:30:44",
+    "audit_data": {
+      "date": "2026-12-01",
+      "morning_predictions": {
+        "mood_score": 43.4,
+        "expected_opening_gap_bias": "Bullish Gap-Up",
+        "expected_gap_points": 183,
+        "options_max_pain_pin_target": 26000,
+        "trap_warning_flagged": "CRITICAL: Severe Bull Trap (Retail Long vs Institutional Short)"
+      },
+      "actual_market_outcome": {
+        "actual_session_high": 26072.4,
+        "actual_session_low": 25933.2,
+        "actual_session_close": 26071.5,
+        "net_session_change_pts": 10.15
+      }
+    },
+    "ai_evaluation": {
+      "audit_verdict": "PARTIAL_DEVIATION",
+      "root_cause_analysis": "Settlement occurred near Max Pain gravity strike with controlled intraday volatility.",
+      "institutional_divergence_summary": "Retail longs were absorbed by institutional limit order queues near the upper boundary.",
+      "adaptive_parameter_adjustment": "Maintain balanced 6-factor weighting with standard VWAP bands."
+    }
+  },
+  {
     "timestamp": "2026-11-30 20:21:36",
     "audit_data": {
       "date": "2026-11-30",
@@ -715,31 +740,6 @@
         "actual_session_low": 25104.8,
         "actual_session_close": 25514.3,
         "net_session_change_pts": 286.35
-      }
-    },
-    "ai_evaluation": {
-      "audit_verdict": "PARTIAL_DEVIATION",
-      "root_cause_analysis": "Settlement occurred near Max Pain gravity strike with controlled intraday volatility.",
-      "institutional_divergence_summary": "Retail longs were absorbed by institutional limit order queues near the upper boundary.",
-      "adaptive_parameter_adjustment": "Maintain balanced 6-factor weighting with standard VWAP bands."
-    }
-  },
-  {
-    "timestamp": "2026-11-19 17:56:38",
-    "audit_data": {
-      "date": "2026-11-19",
-      "morning_predictions": {
-        "mood_score": 32.3,
-        "expected_opening_gap_bias": "Bullish Gap-Up",
-        "expected_gap_points": 51,
-        "options_max_pain_pin_target": 25450,
-        "trap_warning_flagged": "CRITICAL: Severe Bull Trap (Retail Long vs Institutional Short)"
-      },
-      "actual_market_outcome": {
-        "actual_session_high": 25514.3,
-        "actual_session_low": 25104.8,
-        "actual_session_close": 25514.3,
-        "net_session_change_pts": 0.0
       }
     },
     "ai_evaluation": {
