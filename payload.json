@@ -1,6 +1,6 @@
 {
   "exchange_timing": {
-    "ist_time": "2026-12-02 01:48:32 IST",
+    "ist_time": "2026-12-02 03:40:57 IST",
     "date_str": "2026-12-02",
     "is_open": false,
     "is_weekend": false,
@@ -220,7 +220,7 @@
       "S5_Macro_Stress": 0.0,
       "S6_Sector_Breadth": 58.8,
       "S7_Order_Absorption": 28.8,
-      "S8_Lead_Lag_Gap": 76.3
+      "S8_Lead_Lag_Gap": 75.4
     },
     "active_weights": {
       "w1_Derivatives": "20%",
@@ -232,8 +232,8 @@
       "w7_Order_Absorption": "10%",
       "w8_Lead_Lag_Gap": "5%"
     },
-    "news_vector_delta": 0.74,
-    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d753.4) + (0.15\u00d736.0) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d758.8) + (0.1\u00d728.8) + (0.05\u00d776.3) + +0.74 = 34.8"
+    "news_vector_delta": 0.7,
+    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d753.4) + (0.15\u00d736.0) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d758.8) + (0.1\u00d728.8) + (0.05\u00d775.4) + +0.70 = 34.8"
   },
   "raw_scraped_data_feed": {
     "macro": {
@@ -247,14 +247,14 @@
       "vix_z_score_30d": 0.06,
       "parkinson_volatility": 13.27,
       "amihud_illiquidity": 0.0001,
-      "brent_crude_usd": 91.99,
-      "brent_1d_pct": -3.84,
+      "brent_crude_usd": 92.0,
+      "brent_1d_pct": -3.83,
       "usdinr": 92.49,
       "us_10y_yield": 5.05,
-      "sp500_close": 7408.28,
-      "sp500_1d_pct": 0.87,
-      "dxy_close": 104.7,
-      "dxy_1d_pct": 0.3,
+      "sp500_close": 7404.2,
+      "sp500_1d_pct": 0.81,
+      "dxy_close": 104.73,
+      "dxy_1d_pct": 0.33,
       "last_active_session_date": "2026-12-01"
     },
     "derivatives": {
@@ -305,13 +305,26 @@
     },
     "lead_lag_forecast": {
       "gap_bias": "Bullish Gap-Up",
-      "expected_gap_points": 132,
-      "net_macro_lead_pct": 1.054,
-      "sp500_change_pct": 0.87,
-      "dxy_change_pct": 0.3,
-      "crude_change_pct": -3.84
+      "expected_gap_points": 127,
+      "net_macro_lead_pct": 1.015,
+      "sp500_change_pct": 0.81,
+      "dxy_change_pct": 0.33,
+      "crude_change_pct": -3.83
     },
     "news_items": [
+      {
+        "title": "Credit Faces Tough 2027 on Default Risk: Markets Pulse",
+        "link": "https://www.livemint.com/market/credit-faces-tough-2027-on-default-risk-markets-pulse-11796158628473.html",
+        "source": "Livemint",
+        "published": "Wed, 02 Dec 2026 02:27:08 +0530",
+        "published_timestamp": "2026-12-02T02:27:08+05:30",
+        "summary": "Global credit markets face rising defaults among the weakest borrowers that will ripple through to other corners of the asset class via higher borrowing costs, according to the latest Markets Pulse su",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
       {
         "title": "Gold declines as firm dollar weighs; US jobs data in focus",
         "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
@@ -582,8 +595,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.72,
-        "effective_impact": 0.644
+        "beta_decay": 0.69,
+        "effective_impact": 0.62
       },
       {
         "title": "Ather Energy among 4 stocks to close over 2.5% above VWAP",
@@ -595,7 +608,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.72,
+        "beta_decay": 0.69,
         "effective_impact": 0.0
       },
       {
@@ -608,8 +621,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": -1.0,
-        "beta_decay": 0.72,
-        "effective_impact": -0.644
+        "beta_decay": 0.69,
+        "effective_impact": -0.62
       },
       {
         "title": "Gold starts December on weak note, silver steady as dollar strengthens: Gold Silver Rates Live Updates",
@@ -621,8 +634,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": -1.0,
-        "beta_decay": 0.72,
-        "effective_impact": -0.679
+        "beta_decay": 0.69,
+        "effective_impact": -0.654
       },
       {
         "title": "Positive breakout as these 4 stocks close above their 200-DMA",
@@ -634,8 +647,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.71,
-        "effective_impact": 0.679
+        "beta_decay": 0.69,
+        "effective_impact": 0.654
       },
       {
         "title": "Morgan Stanley Sees Asean Stock Opportunity Despite US Chip Curb",
@@ -647,7 +660,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.71,
+        "beta_decay": 0.68,
         "effective_impact": 0.0
       },
       {
@@ -660,8 +673,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.71,
-        "effective_impact": 0.635
+        "beta_decay": 0.68,
+        "effective_impact": 0.612
       },
       {
         "title": "Top stocks to watch today: HDFC Bank, Tata Group Cos, Tech Mahindra, Power Grid, NCC, Dr Reddy\u2019s in focus on 1 December",
@@ -673,8 +686,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.7,
-        "effective_impact": 0.634
+        "beta_decay": 0.68,
+        "effective_impact": 0.611
       },
       {
         "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
@@ -686,8 +699,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.7,
-        "effective_impact": 0.661
+        "beta_decay": 0.67,
+        "effective_impact": 0.636
       },
       {
         "title": "NSE index option volumes hit 8-month high in November",
@@ -699,8 +712,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.7,
-        "effective_impact": 0.626
+        "beta_decay": 0.67,
+        "effective_impact": 0.603
       },
       {
         "title": "Dollar hovers near 20-month high ahead of US labour data",
@@ -712,7 +725,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.69,
+        "beta_decay": 0.67,
         "effective_impact": 0.0
       },
       {
@@ -725,7 +738,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.69,
+        "beta_decay": 0.67,
         "effective_impact": 0.0
       },
       {
@@ -738,7 +751,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.69,
+        "beta_decay": 0.67,
         "effective_impact": 0.0
       },
       {
@@ -751,8 +764,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": -1.0,
-        "beta_decay": 0.69,
-        "effective_impact": -0.655
+        "beta_decay": 0.66,
+        "effective_impact": -0.631
       },
       {
         "title": "Divis Lab, ICICI Bk, Oberoi Realty shares: Top 3 stocks to buy on 1 Dec; check expected returns, stop loss, target price",
@@ -764,7 +777,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.69,
+        "beta_decay": 0.66,
         "effective_impact": 0.0
       },
       {
@@ -777,8 +790,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.68,
-        "effective_impact": 0.616
+        "beta_decay": 0.66,
+        "effective_impact": 0.594
       },
       {
         "title": "Stock market outlook today,1 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
@@ -790,8 +803,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 0.68,
-        "effective_impact": 0.613
+        "beta_decay": 0.66,
+        "effective_impact": 0.59
       },
       {
         "title": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
@@ -803,8 +816,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": -1.0,
-        "beta_decay": 0.68,
-        "effective_impact": -0.646
+        "beta_decay": 0.65,
+        "effective_impact": -0.622
       },
       {
         "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
@@ -816,21 +829,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 0.58,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
-        "source": "Economic Times",
-        "published": "Mon, 30 Nov 2026 21:11:05 +0530",
-        "published_timestamp": "2026-11-30T21:11:05+05:30",
-        "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
         "beta_decay": 0.56,
-        "effective_impact": 0.536
+        "effective_impact": 0.0
       }
     ]
   }
