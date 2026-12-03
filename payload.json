@@ -1,27 +1,27 @@
 {
   "exchange_timing": {
-    "ist_time": "2026-12-03 08:53:47 IST",
+    "ist_time": "2026-12-03 21:28:01 IST",
     "date_str": "2026-12-03",
     "is_open": false,
     "is_weekend": false,
     "is_holiday": false,
     "holiday_name": "",
-    "last_session_date": "2026-12-02",
+    "last_session_date": "2026-12-03",
     "status_label": "MARKET CLOSED: OFF-HOURS",
-    "notice": "MARKET OFF TODAY (MARKET CLOSED: OFF-HOURS). Baseline established from 2026-12-02 session. Off-market news & global cues monitored with zero weekend decay."
+    "notice": "MARKET OFF TODAY (MARKET CLOSED: OFF-HOURS). Baseline established from 2026-12-03 session. Off-market news & global cues monitored with zero weekend decay."
   },
   "speedometer": {
-    "score": 35.5,
+    "score": 37.5,
     "regime": "Balanced Neutral",
     "en": {
-      "summary": "Nifty at 25670.0 (MARKET CLOSED: OFF-HOURS). Volatility Index is 16.1 with Put-Call Ratio of 0.771.",
+      "summary": "Nifty at 25648.5 (MARKET CLOSED: OFF-HOURS). Volatility Index is 15.31 with Put-Call Ratio of 0.771.",
       "why": "FII futures long ratio is suppressed at 11.2% vs Retail at 83.9%. Net institutional flow shows -245.5 Cr distribution.",
-      "what_to_do": "Maintain 35% liquid cash. Set opportunistic SIP deployment factor to 1.15x."
+      "what_to_do": "Maintain 35% liquid cash. Set opportunistic SIP deployment factor to 1.12x."
     },
     "hi": {
-      "summary": "\u0928\u093f\u092b\u094d\u091f\u0940 25670.0 \u092a\u0930 \u0939\u0948 (MARKET CLOSED: OFF-HOURS)\u0964 VIX 16.1 \u0914\u0930 \u092a\u0941\u091f-\u0915\u0949\u0932 \u0930\u0947\u0936\u093f\u092f\u094b 0.771 \u092a\u0930 \u0939\u0948\u0964",
+      "summary": "\u0928\u093f\u092b\u094d\u091f\u0940 25648.5 \u092a\u0930 \u0939\u0948 (MARKET CLOSED: OFF-HOURS)\u0964 VIX 15.31 \u0914\u0930 \u092a\u0941\u091f-\u0915\u0949\u0932 \u0930\u0947\u0936\u093f\u092f\u094b 0.771 \u092a\u0930 \u0939\u0948\u0964",
       "why": "FII \u0932\u0949\u0928\u094d\u0917 \u0905\u0928\u0941\u092a\u093e\u0924 \u0915\u0947\u0935\u0932 11.2% \u0939\u0948 \u091c\u092c\u0915\u093f \u0930\u093f\u091f\u0947\u0932 83.9% \u0932\u0949\u0928\u094d\u0917 \u0939\u0948\u0964 \u0938\u0902\u0938\u094d\u0925\u093e\u0917\u0924 \u092c\u093f\u0915\u0935\u093e\u0932\u0940 -245.5 Cr \u0939\u0948\u0964",
-      "what_to_do": "\u0915\u0948\u0936 \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916\u0947\u0902 \u0914\u0930 SIP \u092e\u0932\u094d\u091f\u0940\u092a\u094d\u0932\u093e\u092f\u0930 1.15x \u0930\u0916\u0947\u0902\u0964"
+      "what_to_do": "\u0915\u0948\u0936 \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924 \u0930\u0916\u0947\u0902 \u0914\u0930 SIP \u092e\u0932\u094d\u091f\u0940\u092a\u094d\u0932\u093e\u092f\u0930 1.12x \u0930\u0916\u0947\u0902\u0964"
     }
   },
   "action_playbook": {
@@ -42,7 +42,7 @@
       "defensive_hedges_pct": 20,
       "selective_equity_pct": 35
     },
-    "multiplier": 1.15
+    "multiplier": 1.12
   },
   "trap_radar": {
     "active_trap": "CRITICAL: Severe Bull Trap (Retail Long vs Institutional Short)",
@@ -59,44 +59,44 @@
   },
   "institutional_microstructure_suite": {
     "large_deals_summary": "Net Flow: -245.5 Cr (Institutional Net Selling)",
-    "max_pain_gravity": "Options pin concentrated at strike 25600 (Gravity Delta: 70 pts)",
-    "order_absorption_status": "Wick-to-Body Skew: 1.12 | Amihud Ratio: 0.0001"
+    "max_pain_gravity": "Options pin concentrated at strike 25600 (Gravity Delta: 48 pts)",
+    "order_absorption_status": "Wick-to-Body Skew: 1.58 | Amihud Ratio: 0.0001"
   },
   "detailed_multi_horizon": {
     "7_days": {
-      "score": 33,
+      "score": 35,
       "verdict": "Consolidation Corridor",
-      "target_range": "24766.8 - 26573.2",
+      "target_range": "24728.0 - 26569.0",
       "downside_prob_pct": 58,
       "upside_prob_pct": 42,
       "en": {
-        "rationale": "ATR (361.26 pts) and Parkinson (13.27%) volatility bounds.",
+        "rationale": "ATR (368.22 pts) and Parkinson (13.24%) volatility bounds.",
         "action": "Avoid chasing breakout spikes; sell premium out-of-the-money."
       },
       "hi": {
-        "rationale": "ATR (361.26) \u0906\u0927\u093e\u0930\u093f\u0924 \u0926\u093e\u092f\u0930\u093e\u0964",
+        "rationale": "ATR (368.22) \u0906\u0927\u093e\u0930\u093f\u0924 \u0926\u093e\u092f\u0930\u093e\u0964",
         "action": "\u090a\u092a\u0930\u0940 \u0938\u094d\u0924\u0930\u094b\u0902 \u092a\u0930 \u0928\u0908 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0938\u0947 \u092c\u091a\u0947\u0902\u0964"
       }
     },
     "30_days": {
-      "score": 38,
+      "score": 40,
       "verdict": "SMA-50 Mean Reversion",
-      "target_range": "24251.2 - 26568.4",
+      "target_range": "24263.3 - 26546.2",
       "downside_prob_pct": 55,
       "upside_prob_pct": 45,
       "en": {
-        "rationale": "Mean-reversion pull towards 50-day moving average (23822.31).",
+        "rationale": "Mean-reversion pull towards 50-day moving average (23868.35).",
         "action": "Rebalance high-beta equities if extension exceeds 3% from SMA-50."
       },
       "hi": {
-        "rationale": "50-\u0926\u093f\u0928 \u0915\u0947 \u0914\u0938\u0924 (23822.31) \u0915\u0940 \u0924\u0930\u092b \u0932\u094c\u091f\u0928\u0947 \u0915\u093e \u0905\u0928\u0941\u092e\u093e\u0928\u0964",
+        "rationale": "50-\u0926\u093f\u0928 \u0915\u0947 \u0914\u0938\u0924 (23868.35) \u0915\u0940 \u0924\u0930\u092b \u0932\u094c\u091f\u0928\u0947 \u0915\u093e \u0905\u0928\u0941\u092e\u093e\u0928\u0964",
         "action": "\u0914\u0938\u0924 \u0938\u0947 \u092c\u0939\u0941\u0924 \u0926\u0942\u0930 \u091c\u093e\u0928\u0947 \u092a\u0930 \u092e\u0941\u0928\u093e\u092b\u093e \u092c\u093e\u0902\u0927\u0947\u0902\u0964"
       }
     },
     "3_months": {
       "score": 54,
       "verdict": "Corporate EPS Horizon",
-      "target_range": "24129.8 - 27595.2",
+      "target_range": "24109.6 - 27572.1",
       "downside_prob_pct": 42,
       "upside_prob_pct": 58,
       "en": {
@@ -111,7 +111,7 @@
     "6_months": {
       "score": 58,
       "verdict": "Monetary Policy Corridor",
-      "target_range": "23359.7 - 29135.5",
+      "target_range": "23340.1 - 29111.0",
       "downside_prob_pct": 38,
       "upside_prob_pct": 62,
       "en": {
@@ -126,7 +126,7 @@
     "1_year": {
       "score": 65,
       "verdict": "Structural GDP 6.5% + EPS Expansion",
-      "target_range": "22589.6 - 31317.4",
+      "target_range": "22570.7 - 31291.2",
       "downside_prob_pct": 30,
       "upside_prob_pct": 70,
       "en": {
@@ -142,46 +142,46 @@
   "sector_analysis": [
     {
       "sector": "BANK",
-      "score": 54,
+      "score": 51,
       "trend": "Bullish",
-      "target": "20D SMA: 61529.55",
-      "why": "5D RS vs Nifty: +1.25%",
+      "target": "20D SMA: 61916.34",
+      "why": "5D RS vs Nifty: +0.45%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "IT",
-      "score": 44,
+      "score": 45,
       "trend": "Bullish",
-      "target": "20D SMA: 32293.81",
-      "why": "5D RS vs Nifty: -1.66%",
+      "target": "20D SMA: 32281.08",
+      "why": "5D RS vs Nifty: -1.33%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "AUTO",
-      "score": 47,
+      "score": 49,
       "trend": "Bullish",
-      "target": "20D SMA: 28005.39",
-      "why": "5D RS vs Nifty: -0.62%",
+      "target": "20D SMA: 28101.73",
+      "why": "5D RS vs Nifty: -0.17%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "METAL",
-      "score": 58,
+      "score": 48,
       "trend": "Bearish",
-      "target": "20D SMA: 12267.49",
-      "why": "5D RS vs Nifty: +2.42%",
+      "target": "20D SMA: 12251.38",
+      "why": "5D RS vs Nifty: -0.38%",
       "en_action": "Underperforming; hold defensive hedges",
       "hi_action": "\u0915\u092e\u091c\u094b\u0930\u0940 \u0939\u0948; \u0928\u0908 \u0916\u0930\u0940\u0926\u093e\u0930\u0940 \u0938\u0947 \u092c\u091a\u0947\u0902"
     },
     {
       "sector": "PHARMA",
-      "score": 59,
+      "score": 61,
       "trend": "Bullish",
-      "target": "20D SMA: 28522.2",
-      "why": "5D RS vs Nifty: +2.65%",
+      "target": "20D SMA: 28655.81",
+      "why": "5D RS vs Nifty: +3.25%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
@@ -189,38 +189,38 @@
       "sector": "FMCG",
       "score": 47,
       "trend": "Bullish",
-      "target": "20D SMA: 47906.05",
-      "why": "5D RS vs Nifty: -0.68%",
+      "target": "20D SMA: 48067.1",
+      "why": "5D RS vs Nifty: -0.76%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     },
     {
       "sector": "ENERGY",
-      "score": 55,
+      "score": 53,
       "trend": "Bullish",
-      "target": "20D SMA: 37101.39",
-      "why": "5D RS vs Nifty: +1.55%",
+      "target": "20D SMA: 37149.7",
+      "why": "5D RS vs Nifty: +0.95%",
       "en_action": "Accretive momentum; buy shallow pullbacks",
       "hi_action": "\u092e\u091c\u092c\u0942\u0924 \u0930\u0941\u091d\u093e\u0928; \u0917\u093f\u0930\u093e\u0935\u091f \u092a\u0930 \u0916\u0930\u0940\u0926\u0947\u0902"
     }
   ],
   "portfolio_gps": {
-    "dynamic_sip_multiplier": 1.15,
+    "dynamic_sip_multiplier": 1.12,
     "lot_size": 25,
-    "nifty_lot_value": 641750,
+    "nifty_lot_value": 641212,
     "cascade_risk_pct": 95
   },
   "master_16_factor_audit": {
     "regime_mode": "Balanced Equilibrium Regime",
     "sub_scores": {
       "S1_Derivatives": 13.2,
-      "S2_Volatility": 57.8,
-      "S3_Options_Gamma": 35.1,
+      "S2_Volatility": 79.5,
+      "S3_Options_Gamma": 36.1,
       "S4_Large_Deals": 25.4,
       "S5_Macro_Stress": 0.0,
-      "S6_Sector_Breadth": 57.0,
-      "S7_Order_Absorption": 47.0,
-      "S8_Lead_Lag_Gap": 59.7
+      "S6_Sector_Breadth": 52.9,
+      "S7_Order_Absorption": 35.5,
+      "S8_Lead_Lag_Gap": 70.8
     },
     "active_weights": {
       "w1_Derivatives": "20%",
@@ -232,30 +232,30 @@
       "w7_Order_Absorption": "10%",
       "w8_Lead_Lag_Gap": "5%"
     },
-    "news_vector_delta": 0.18,
-    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d757.8) + (0.15\u00d735.1) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d757.0) + (0.1\u00d747.0) + (0.05\u00d759.7) + +0.18 = 35.5"
+    "news_vector_delta": 0.0,
+    "final_formula_proof": "Score = (0.2\u00d713.2) + (0.15\u00d779.5) + (0.15\u00d736.1) + (0.1\u00d725.4) + (0.1\u00d70.0) + (0.15\u00d752.9) + (0.1\u00d735.5) + (0.05\u00d770.8) + +0.00 = 37.5"
   },
   "raw_scraped_data_feed": {
     "macro": {
-      "nifty_close": 25670.0,
-      "nifty_1d_pct": -0.86,
-      "nifty_50_sma": 23822.31,
-      "nifty_200_sma": 24006.32,
-      "atr_14": 361.26,
-      "india_vix": 16.1,
-      "vix_30d_mean": 16.23,
-      "vix_z_score_30d": -0.15,
-      "parkinson_volatility": 13.27,
+      "nifty_close": 25648.5,
+      "nifty_1d_pct": -0.08,
+      "nifty_50_sma": 23868.35,
+      "nifty_200_sma": 24005.23,
+      "atr_14": 368.22,
+      "india_vix": 15.31,
+      "vix_30d_mean": 16.25,
+      "vix_z_score_30d": -1.14,
+      "parkinson_volatility": 13.24,
       "amihud_illiquidity": 0.0001,
-      "brent_crude_usd": 92.48,
-      "brent_1d_pct": -2.44,
-      "usdinr": 92.98,
-      "us_10y_yield": 5.08,
-      "sp500_close": 7401.26,
-      "sp500_1d_pct": -0.04,
-      "dxy_close": 104.96,
-      "dxy_1d_pct": 0.23,
-      "last_active_session_date": "2026-12-02"
+      "brent_crude_usd": 90.64,
+      "brent_1d_pct": -4.92,
+      "usdinr": 92.87,
+      "us_10y_yield": 5.07,
+      "sp500_close": 7384.13,
+      "sp500_1d_pct": -0.23,
+      "dxy_close": 104.99,
+      "dxy_1d_pct": 0.14,
+      "last_active_session_date": "2026-12-03"
     },
     "derivatives": {
       "is_live_nse": false,
@@ -272,7 +272,7 @@
       "pcr_oi": 0.771,
       "pcr_vol": 0.771,
       "max_pain_strike": 25600,
-      "strike_gravity_delta": 70
+      "strike_gravity_delta": 48
     },
     "options_microstructure": {
       "is_live_nse": false,
@@ -289,7 +289,7 @@
       "pcr_oi": 0.771,
       "pcr_vol": 0.771,
       "max_pain_strike": 25600,
-      "strike_gravity_delta": 70
+      "strike_gravity_delta": 48
     },
     "large_deals": {
       "net_institutional_flow_cr": -245.5,
@@ -299,19 +299,279 @@
       "recent_deals": []
     },
     "order_absorption": {
-      "wick_to_body_ratio": 1.12,
+      "wick_to_body_ratio": 1.58,
       "candle_sign": -1.0,
       "amihud_ratio": 0.0001
     },
     "lead_lag_forecast": {
       "gap_bias": "Bullish Gap-Up",
-      "expected_gap_points": 49,
-      "net_macro_lead_pct": 0.389,
-      "sp500_change_pct": -0.04,
-      "dxy_change_pct": 0.23,
-      "crude_change_pct": -2.44
+      "expected_gap_points": 104,
+      "net_macro_lead_pct": 0.831,
+      "sp500_change_pct": -0.23,
+      "dxy_change_pct": 0.14,
+      "crude_change_pct": -4.92
     },
     "news_items": [
+      {
+        "title": "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors? Key details",
+        "link": "https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 20:57:01 +0530",
+        "published_timestamp": "2026-12-03T20:57:01+05:30",
+        "summary": "Nasdaq and NYSE Arca plan to introduce 23-hour trading, five days a week, from December 2026. The expanded schedule could let Indian investors trade eligible US-listed shares during local business hou",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Mapping the Market: Goldman shares ready to rebound",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 20:45:07 +0530",
+        "published_timestamp": "2026-12-03T20:45:07+05:30",
+        "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.95
+      },
+      {
+        "title": "American Eagle falls as concerns around women's denim business linger",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 20:42:59 +0530",
+        "published_timestamp": "2026-12-03T20:42:59+05:30",
+        "summary": "Shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday after the apparel retailer missed quarterly sales expectations, bogged down by weakness in its ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": -1.0,
+        "beta_decay": 1.0,
+        "effective_impact": -0.95
+      },
+      {
+        "title": "BEML bags  \u20b9767 crore order for indigenous mine burier; stock up 75% from March lows \u2014 can the rally sustain?",
+        "link": "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 19:45:54 +0530",
+        "published_timestamp": "2026-12-03T19:45:54+05:30",
+        "summary": "BEML secured a  \u20b9767.54 crore Ministry of Defence order to produce India\u2019s first indigenous Self-Propelled Mine Burier, designed by DRDO. The win follows a  \u20b9320 crore Coal India contract for electric",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "Gold falls nearly 31% from January peak: What past bear markets tell investors about buying now",
+        "link": "https://www.livemint.com/market/commodities/gold-falls-nearly-31-from-january-peak-what-past-bear-markets-tell-investors-about-buying-now-11796302640442.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 19:39:38 +0530",
+        "published_timestamp": "2026-12-03T19:39:38+05:30",
+        "summary": "Households in India often treat gold as a safe haven, yet the metal has still suffered sharp and sometimes prolonged declines. International prices have at times fallen more than 50 per cent, with som",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": -1.0,
+        "beta_decay": 1.0,
+        "effective_impact": -0.9
+      },
+      {
+        "title": "IEX incorporates wholly-owned subsidiary for mineral trading",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 19:23:20 +0530",
+        "published_timestamp": "2026-12-03T19:23:20+05:30",
+        "summary": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the B",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 19:21:42 +0530",
+        "published_timestamp": "2026-12-03T19:21:42+05:30",
+        "summary": "Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785, citing a fa",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 19:19:43 +0530",
+        "published_timestamp": "2026-12-03T19:19:43+05:30",
+        "summary": "The Securities and Exchange Board of India (SEBI) on Thursday eased the unitholder approval norms for the conversion of privately listed Infrastructure Investment Trusts (InvITs) into public InvITs by",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 19:18:11 +0530",
+        "published_timestamp": "2026-12-03T19:18:11+05:30",
+        "summary": "The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "US stocks edge lower ahead of Nvidia CEO Huang\u2019s Senate hearing: Stock Market Live Updates",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-cryptocurrency-bitcoin-price-jensen-huang-fed-rate-hike-meta-tesla-nvidia-salesforce-apple-alphabet-coinbase-strategy-treasury-yield-news-3rd-december-2026/liveblog/136421076.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 18:55:11 +0530",
+        "published_timestamp": "2026-12-03T18:55:11+05:30",
+        "summary": " ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "VIP Industries approves  \u20b9400 crore rights issue as stock languishes 70% below peak; what's next for investors?",
+        "link": "https://www.livemint.com/market/vip-industries-approves-rs-400-crore-rights-issue-as-stock-languishes-70-below-peak-whats-next-for-investors-11796301569667.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 18:50:42 +0530",
+        "published_timestamp": "2026-12-03T18:50:42+05:30",
+        "summary": "VIP Industries has approved a rights issue of up to  \u20b9400 crore, offering fully paid-up shares with a face value of  \u20b92 each to eligible existing shareholders. The issue price, entitlement ratio, reco",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "India bonds end higher as bulls step in before RBI policy decision",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 18:39:34 +0530",
+        "published_timestamp": "2026-12-03T18:39:34+05:30",
+        "summary": "Indian government bonds gained on Thursday, with bond bulls stepping up purchases a day ahead of the Reserve Bank of India's ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.95
+      },
+      {
+        "title": "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 18:27:32 +0530",
+        "published_timestamp": "2026-12-03T18:27:32+05:30",
+        "summary": "Bitcoin has plunged 32% in a month, with institutional selling, ETF outflows, rising Treasury yields and Fed uncertainty weighing on sentiment. Here are five factors driving the crypto crash. ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": -1.0,
+        "beta_decay": 1.0,
+        "effective_impact": -0.95
+      },
+      {
+        "title": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
+        "source": "Economic Times",
+        "published": "Thu, 03 Dec 2026 17:32:59 +0530",
+        "published_timestamp": "2026-12-03T17:32:59+05:30",
+        "summary": "Seven BSE 1000 stocks, including Navneet Education, CreditAccess Grameen and KEC International, hit fresh 52-week lows on Thursday, with shares declining up to 11% over the past month. ",
+        "is_rumor": false,
+        "credibility_weight": 0.95,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Bitcoin price forecast: World's most traded crypto falls 9%, lowest since Sept 2024 | Can it rise to $65,000 mark again?",
+        "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-price-forecast-worlds-most-traded-crypto-falls-9-lowest-since-sept-2024-can-it-rise-to-65-000-mark-again-11796295322263.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 17:10:26 +0530",
+        "published_timestamp": "2026-12-03T17:10:26+05:30",
+        "summary": "Bitcoin price forecast: Bitcoin, the world's largest and most actively traded cryptocurrency, plunged more than 9% to nearly $53,500, its lowest level since September 2024.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": -1.0,
+        "beta_decay": 1.0,
+        "effective_impact": -0.9
+      },
+      {
+        "title": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
+        "link": "https://www.livemint.com/market/stock-market-news/nse-sme-stock-with-1-10-stock-split-history-jumps-despite-weak-bias-on-dalal-street-gets-bse-nod-for-mainboard-listing-11796295738303.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 17:08:15 +0530",
+        "published_timestamp": "2026-12-03T17:08:15+05:30",
+        "summary": "NSE-listed SME stock finished 2.60% higher despite key indices Sensex, Nifty and Bank Nifty ending lower on Thursday",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "Shiprocket shares jump 10% as winning streak extends to 4th day; why is the newly listed stock rallying?",
+        "link": "https://www.livemint.com/market/stock-market-news/shiprocket-shares-jump-10-as-winning-streak-extends-to-4th-day-why-is-the-newly-listed-stock-rallying-11795802218230.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 16:58:56 +0530",
+        "published_timestamp": "2026-12-03T16:58:56+05:30",
+        "summary": "Shiprocket shares jumped 10.3% to  \u20b9124.30, marking their biggest intraday rise in three months, as trading volumes surged to nearly 11 times the weekly average. The stock has gained 12.5% in December",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 1.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.9
+      },
+      {
+        "title": "Gold price prediction:  \u20b91 lakh or  \u20b91.50 lakh? Where may rates go in India on MCX after the US Fed meeting? Explained",
+        "link": "https://www.livemint.com/market/commodities/gold-price-prediction-rs-1-lakh-or-rs-1-50-lakh-where-may-rates-go-in-india-on-mcx-after-the-us-fed-meeting-explained-11796290470373.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 16:18:00 +0530",
+        "published_timestamp": "2026-12-03T16:18:00+05:30",
+        "summary": "Gold price prediction: The MCX gold rate today is facing major resistance at  \u20b91,32,000 per gm, whereas the COMEX gold price today is facing major resistance at $3,800 per ounce",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
+      {
+        "title": "Salesforce stock crashes 11% in pre-market trade despite Q3 earnings beat; what's worrying investors?",
+        "link": "https://www.livemint.com/market/salesforce-stock-crashes-11-in-pre-market-trade-despite-q3-earnings-beat-whats-worrying-investors-11796292990240.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 16:04:21 +0530",
+        "published_timestamp": "2026-12-03T16:04:21+05:30",
+        "summary": "Salesforce shares fell about 11% in pre-market trading after its fourth-quarter revenue and earnings forecasts missed expectations, despite beating estimates for third-quarter results.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": -1.0,
+        "beta_decay": 1.0,
+        "effective_impact": -0.9
+      },
+      {
+        "title": "RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike? Check date, time, expectations, where to watch",
+        "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html",
+        "source": "Livemint",
+        "published": "Thu, 03 Dec 2026 16:02:15 +0530",
+        "published_timestamp": "2026-12-03T16:02:15+05:30",
+        "summary": "RBI MPC meeting: According to market experts, the central bank is widely expected to increase the benchmark repo rate by 25 basis points (bps), following a similar hike in October.",
+        "is_rumor": false,
+        "credibility_weight": 0.9,
+        "raw_sentiment": 0.0,
+        "beta_decay": 1.0,
+        "effective_impact": 0.0
+      },
       {
         "title": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
         "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-bse-jio-platforms-paytm-ntpc-meesho-lenskart-and-11-others-in-focus-on-3-december-11796264763951.html",
@@ -322,8 +582,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.9
+        "beta_decay": 0.78,
+        "effective_impact": -0.698
       },
       {
         "title": "Indian shares may open higher after 2-day losses; RBI policy awaited",
@@ -335,7 +595,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.76,
         "effective_impact": 0.0
       },
       {
@@ -348,7 +608,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.76,
         "effective_impact": 0.0
       },
       {
@@ -361,8 +621,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
+        "beta_decay": 0.76,
+        "effective_impact": -0.721
       },
       {
         "title": "Gold eases after rally as focus shifts to US payrolls report",
@@ -374,7 +634,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.76,
         "effective_impact": 0.0
       },
       {
@@ -387,8 +647,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.76,
+        "effective_impact": 0.718
       },
       {
         "title": "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
@@ -400,8 +660,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.75,
+        "effective_impact": 0.713
       },
       {
         "title": "Falling metal prices can squeeze cable &amp; wire company margins in near term",
@@ -413,8 +673,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.9
+        "beta_decay": 0.75,
+        "effective_impact": -0.674
       },
       {
         "title": "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
@@ -426,8 +686,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.75,
+        "effective_impact": 0.671
       },
       {
         "title": "Global Market Today: Asian stocks post modest gains, oil advances",
@@ -439,8 +699,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
+        "beta_decay": 0.74,
+        "effective_impact": 0.702
       },
       {
         "title": "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
@@ -452,7 +712,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.73,
         "effective_impact": 0.0
       },
       {
@@ -465,7 +725,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.73,
         "effective_impact": 0.0
       },
       {
@@ -478,7 +738,7 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.73,
         "effective_impact": 0.0
       },
       {
@@ -491,7 +751,7 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.73,
         "effective_impact": 0.0
       },
       {
@@ -504,8 +764,8 @@
         "is_rumor": false,
         "credibility_weight": 0.95,
         "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
+        "beta_decay": 0.73,
+        "effective_impact": -0.697
       },
       {
         "title": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
@@ -517,8 +777,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.73,
+        "effective_impact": 0.655
       },
       {
         "title": "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
@@ -530,8 +790,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.7,
+        "effective_impact": 0.63
       },
       {
         "title": "Warren Buffett Invested Little in India, But Inspired Many",
@@ -543,8 +803,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.9
+        "beta_decay": 0.7,
+        "effective_impact": -0.626
       },
       {
         "title": "Goldman Sees a Higher Bar for Risk-Taking Across Markets in 2027",
@@ -556,8 +816,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
+        "beta_decay": 0.69,
+        "effective_impact": 0.618
       },
       {
         "title": "London cocoa climbs to one-month high, while sugar falls",
@@ -569,268 +829,8 @@
         "is_rumor": false,
         "credibility_weight": 0.9,
         "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
+        "beta_decay": 0.68,
         "effective_impact": 0.0
-      },
-      {
-        "title": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
-        "link": "https://www.livemint.com/market/spacex-anthropic-mega-ipos-usher-in-rise-of-retail-investors-11796241562592.html",
-        "source": "Livemint",
-        "published": "Thu, 03 Dec 2026 01:29:22 +0530",
-        "published_timestamp": "2026-12-03T01:29:22+05:30",
-        "summary": "International and retail investors carried a massive year for initial public offerings, and will continue to underpin equity capital markets going forward, according to Evercore Inc.\u2019s \u00a0Kristen Grippi",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.9
-      },
-      {
-        "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 21:38:00 +0530",
-        "published_timestamp": "2026-12-02T21:38:00+05:30",
-        "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
-      },
-      {
-        "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
-        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 21:31:07 +0530",
-        "published_timestamp": "2026-12-02T21:31:07+05:30",
-        "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India\u2019s anti-money laundering laws. The company reportedl",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
-        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 21:28:09 +0530",
-        "published_timestamp": "2026-12-02T21:28:09+05:30",
-        "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiati",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 21:12:08 +0530",
-        "published_timestamp": "2026-12-02T21:12:08+05:30",
-        "summary": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks\u2014Ipca Laboratories, Trent an",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
-        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 19:13:49 +0530",
-        "published_timestamp": "2026-12-02T19:13:49+05:30",
-        "summary": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misalloc",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 19:11:56 +0530",
-        "published_timestamp": "2026-12-02T19:11:56+05:30",
-        "summary": "The Securities and Exchange Board of India (SEBI) has clarified that independent directors on the boards of asset management companies (AMCs) can also serve as independent directors on the boards of t",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 19:09:01 +0530",
-        "published_timestamp": "2026-12-02T19:09:01+05:30",
-        "summary": "Anand Mahindra honored Warren Buffett, emphasizing his wisdom that extended beyond financial markets and investments. He highlighted Buffett's choice to pledge his fortune towards charitable causes, s",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Raymond vs PTC Industries: Both aerospace stocks show resilience against market crash; which defence stock to buy?",
-        "link": "https://www.livemint.com/market/stock-market-news/raymond-vs-ptc-industries-both-aerospace-stocks-show-resilience-against-market-crash-which-defence-stock-to-buy-11796206354351.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 16:28:31 +0530",
-        "published_timestamp": "2026-12-02T16:28:31+05:30",
-        "summary": "PTC Industries offers deeper upstream specialization in aerospace superalloys and titanium with higher trailing profitability, while Raymond offers higher top-line revenue, say experts",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 16:19:35 +0530",
-        "published_timestamp": "2026-12-02T16:19:35+05:30",
-        "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX marke",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.95
-      },
-      {
-        "title": "Gold vs Silver prices: Which one can offer better rate returns to investors? Tata Mutual Fund suggests this strategy",
-        "link": "https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-can-offer-better-rate-returns-to-investors-tata-mutual-fund-suggests-this-strategy-11796207268672.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 16:14:59 +0530",
-        "published_timestamp": "2026-12-02T16:14:59+05:30",
-        "summary": "After steep November sell-off, Tata Mutual Fund remains positive on gold and silver over the medium to long term, recommending a 70:30 allocation. It suggests staggered investing as prices remain vola",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Back with a bang! After 14% fall in a year, Redtape shares jump 7% defying Sensex, Nifty crash - Rally reason explained",
-        "link": "https://www.livemint.com/market/stock-market-news/back-with-a-bang-after-14-fall-in-a-year-redtape-shares-jump-7-defying-sensex-nifty-crash-rally-reason-explained-11796205817463.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 16:12:13 +0530",
-        "published_timestamp": "2026-12-02T16:12:13+05:30",
-        "summary": "The stock has also advanced 7.95% over the past two weeks and 4.28% over the past month.&nbsp;",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "IPO lock-in expiry: ESDS, Purple Style, Rentomojo, and more - Anchor lock-ins ends for these 18 stocks by Dec 15 | List",
-        "link": "https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-esds-purple-style-rentomojo-and-more-anchor-lock-ins-ends-for-these-18-stocks-by-dec-15-list-11796205724260.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 15:41:56 +0530",
-        "published_timestamp": "2026-12-02T15:41:56+05:30",
-        "summary": "Anchor lock-in periods for 18 recently listed companies expire from December 1 to 15, making some previously restricted shares eligible to trade. Eleven stocks are above their IPO prices and seven bel",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Warren Buffett\u2019s top 10 quotes about life, investing and everything under the sun",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 15:15:50 +0530",
-        "published_timestamp": "2026-12-02T15:15:50+05:30",
-        "summary": " ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.95
-      },
-      {
-        "title": "Small-cap stock under  \u20b950 hits 20% upper circuit despite stock market crash; Do you own?",
-        "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-bhatia-communications-retail-hits-20-upper-circuit-despite-stock-market-crash-do-you-o-11796201187675.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 15:14:42 +0530",
-        "published_timestamp": "2026-12-02T15:14:42+05:30",
-        "summary": "Small-cap stock under  \u20b950: The small-cap stock opened at  \u20b940.45 apiece on BSE today, as compared to previous close of  \u20b938.57 on Tuesday and touched an intraday high of  \u20b946.28 on December 2.",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Best telecom stock to buy: Vodafone Idea vs Jio Platforms vs Bharti Airtel \u2014 which is a better share? What experts say?",
-        "link": "https://www.livemint.com/market/stock-market-news/best-telecom-stock-to-buy-vodafone-idea-vs-jio-platforms-vs-bharti-airtel-which-is-a-better-share-what-experts-say-11796200559653.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 15:04:29 +0530",
-        "published_timestamp": "2026-12-02T15:04:29+05:30",
-        "summary": "Vodafone Idea vs Jio Platforms vs Bharti Airtel: On the basis of Q2 Results 2026, Vodafone Idea shares are a high risk turnaround, say experts",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
-      },
-      {
-        "title": "RIP Warren Buffett! From Raamdeo Agrawal to Ramesh Damani, Indian market veterans share lessons from investment magnate",
-        "link": "https://www.livemint.com/market/stock-market-news/rip-warren-buffett-from-raamdeo-agrawal-to-ramesh-damani-indian-market-veterans-share-lessons-from-investment-magnate-11796201113608.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 14:43:16 +0530",
-        "published_timestamp": "2026-12-02T14:43:16+05:30",
-        "summary": "Indian stock market experts have paid tribute to Warren Buffett, remembering him as a teacher whose investment principles influenced generations. Raamdeo Agrawal, Ramesh Damani and Ravi Dharamshi prai",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": -1.0,
-        "beta_decay": 1.0,
-        "effective_impact": -0.9
-      },
-      {
-        "title": "RBI Deputy Governor calls for broader bond market liquidity",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
-        "source": "Economic Times",
-        "published": "Wed, 02 Dec 2026 14:27:33 +0530",
-        "published_timestamp": "2026-12-02T14:27:33+05:30",
-        "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year ",
-        "is_rumor": false,
-        "credibility_weight": 0.95,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Encube Ethicals IPO: Ace investors RK Damani, Amansa, Enam, Tarun Jain invests  \u20b9170 cr in pre-IPO round | Details here",
-        "link": "https://www.livemint.com/market/ipo/encube-ethicals-ipo-ace-investors-rk-damani-amansa-enam-tarun-jain-invests-170-cr-in-pre-ipo-round-details-here-11796199096104.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 14:14:44 +0530",
-        "published_timestamp": "2026-12-02T14:14:44+05:30",
-        "summary": "Encube Ethicals IPO: The promoters of Encube Ethicals, in consultation with the book-running lead managers (BRLMs) to the IPO, have undertaken a secondary transfer of 2,587,508 equity shares at  \u20b9657 ",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 0.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.0
-      },
-      {
-        "title": "Black Box shares: AI stock rallies 70% in 2026; what's driving the surge | Target, other key levels you may like to know",
-        "link": "https://www.livemint.com/market/stock-market-news/black-box-shares-ai-stock-rallies-70-in-2026-whats-driving-the-surge-target-other-key-levels-you-may-like-to-know-11796196968767.html",
-        "source": "Livemint",
-        "published": "Wed, 02 Dec 2026 13:44:07 +0530",
-        "published_timestamp": "2026-12-02T13:44:07+05:30",
-        "summary": "Black Box shares rose nearly 5% in early trade on Wednesday before turning lower, with  \u20b9950\u2013 \u20b9970 identified as a key resistance zone. The company reported strong Q2 FY27 growth, an 88% rise in its o",
-        "is_rumor": false,
-        "credibility_weight": 0.9,
-        "raw_sentiment": 1.0,
-        "beta_decay": 1.0,
-        "effective_impact": 0.9
       }
     ]
   }
